@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "source": "Public view counts (data/latest-videos.json, data/past-performance.json) and YouTube Studio's AI analysis of 21 Nov 2026. View counts on the page are read live from those files.",
-  "headline": "Two pillars work, and YouTube's own AI agrees: (1) practical, cost-saving dev tooling (average 159 views, with Shorts at 186–197), and (2) grounded long-form career and industry takes with a data angle (average 287). What doesn't work is mindset Shorts (average 35) and narrow commentary (average 42).",
+  "headline": "Two pillars work, and YouTube's own AI agrees: (1) practical, cost-saving dev tooling (average 167 views, with Shorts at 188–197), and (2) grounded long-form career and industry takes with a data angle (average 338, led by the junior-dev J-Curve video at 594). What doesn't work is mindset Shorts (average 36) and narrow commentary (average 43).",
   "works": [
     {
       "key": "tooling",
@@ -75,7 +75,8 @@
         "fJjxujMASkQ",
         "YZqcACObMws",
         "Frty5ICAdOo",
-        "VOtlOfpXVU8"
+        "VOtlOfpXVU8",
+        "_tYzckEn6O8"
       ],
       "examples": [
         {
@@ -213,11 +214,11 @@
   "exceptions": [
     {
       "id": "OGB69NVn8ZU",
-      "note": "A mindset Short that did work (148). It's a story with something at stake ('I walked in anyway'), not a slogan."
+      "note": "A mindset Short that did work (149). It's a story with something at stake ('I walked in anyway'), not a slogan."
     },
     {
       "id": "KVKJRdkH-B8",
-      "note": "An explainer that worked (142) next to one on the same topic that didn't ('AI Doesn't Read Words', 24 views, now classed under narrow/general). Clear packaging beat a vague hook."
+      "note": "An explainer that worked (144) next to one on the same topic that didn't ('AI Doesn't Read Words', 24 views, now classed under narrow/general). Clear packaging beat a vague hook."
     }
   ]
 }

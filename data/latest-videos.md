@@ -1,9 +1,11 @@
 # Latest Released Videos: @RifatErdemSahin
 
-Auto-generated on: 2026-11-23 08:04:02 UTC
+Auto-generated on: 2026-11-30 08:13:20 UTC
 
 | Date | Type | Title | Link |
 | :--- | :---: | :--- | :--- |
+| `2026-11-28` | **📹 Long Video** | The 4 New Rules of the AI Economy | [Watch on YouTube](https://www.youtube.com/watch?v=mJn4_SS80xc) |
+| `2026-11-23` | **🎬 Short** | Reverse Engineer Any Video Into an AI-Ready Template | Delivery Pilot #Shorts | [Watch on YouTube](https://www.youtube.com/shorts/6aq1oz-cKhQ) |
 | `2026-11-21` | **🎬 Short** | Rider, Driver or Pilot? How Junior Devs Ship 10× Faster | [Watch on YouTube](https://www.youtube.com/shorts/6alMTPb2Xtk) |
 | `2026-11-21` | **📹 Long Video** | The UK Junior Dev Crash Is a J-Curve (And Here's the Upswing) | [Watch on YouTube](https://www.youtube.com/watch?v=_tYzckEn6O8) |
 | `2026-11-20` | **📹 Long Video** | Stuck in Red Tape? How I Use AI When a Process Gets Confusing | [Watch on YouTube](https://www.youtube.com/watch?v=LGbDImaufGI) |
@@ -17,12 +19,28 @@ Auto-generated on: 2026-11-23 08:04:02 UTC
 | `2026-09-13` | **📹 Long Video** | Elon Says Work Is Ending. The Data Says Otherwise. | [Watch on YouTube](https://www.youtube.com/watch?v=fJjxujMASkQ) |
 | `2026-09-12` | **🎬 Short** | Get AI Certified & Upgrade Your Career Fast 🚀 | [Watch on YouTube](https://www.youtube.com/shorts/k9CHPa7eLoc) |
 | `2026-09-06` | **📹 Long Video** | How to Turn Unpredictable AI Outputs into Production-Ready Code | Certified AI Associate Module 1.1 | [Watch on YouTube](https://www.youtube.com/watch?v=SFtoQKA9ZUA) |
-| `2026-08-30` | **🎬 Short** | Don't Blame Your Degree. Level Up Your AI Skills. | [Watch on YouTube](https://www.youtube.com/shorts/omC9xa6G7u4) |
-| `2026-08-28` | **🎬 Short** | They Called AI a Con. I Walked In Anyway. | [Watch on YouTube](https://www.youtube.com/shorts/OGB69NVn8ZU) |
 
 ---
 
 ## Video Details & Thumbnails
+
+### The 4 New Rules of the AI Economy
+- **Format:** 📹 Long Video
+- **Released:** 2026-11-28 22:30 UTC
+- **URL:** [https://www.youtube.com/watch?v=mJn4_SS80xc](https://www.youtube.com/watch?v=mJn4_SS80xc)
+- **Description:** AI is rewriting who gets paid. In 1947, $65 of every $100 an American company earned went to the people doing the work. Today it's $53, the lowest ever recorded. Here are the 4 new...
+
+[![Thumbnail](https://i2.ytimg.com/vi/mJn4_SS80xc/hqdefault.jpg)](https://www.youtube.com/watch?v=mJn4_SS80xc)
+
+### Reverse Engineer Any Video Into an AI-Ready Template | Delivery Pilot #Shorts
+- **Format:** 🎬 Short
+- **Released:** 2026-11-23 21:15 UTC
+- **URL:** [https://www.youtube.com/shorts/6aq1oz-cKhQ](https://www.youtube.com/shorts/6aq1oz-cKhQ)
+- **Description:** What if you could reverse engineer any video editing style without spending hours setting up production tools?
+
+We intake any video and output an AI-ready template (JSON blueprint)...
+
+[![Thumbnail](https://i3.ytimg.com/vi/6aq1oz-cKhQ/hqdefault.jpg)](https://www.youtube.com/shorts/6aq1oz-cKhQ)
 
 ### Rider, Driver or Pilot? How Junior Devs Ship 10× Faster
 - **Format:** 🎬 Short
@@ -151,27 +169,3 @@ https://www.skool.com/delivery-pilot-8938
 Unpredictable AI outputs, messy formatting, and hallucinated dates aren...
 
 [![Thumbnail](https://i4.ytimg.com/vi/SFtoQKA9ZUA/hqdefault.jpg)](https://www.youtube.com/watch?v=SFtoQKA9ZUA)
-
-### Don't Blame Your Degree. Level Up Your AI Skills.
-- **Format:** 🎬 Short
-- **Released:** 2026-08-30 08:57 UTC
-- **URL:** [https://www.youtube.com/shorts/omC9xa6G7u4](https://www.youtube.com/shorts/omC9xa6G7u4)
-- **Description:** 🚀 Join our AI Architect & Builder Community: https://www.skool.com/delivery-pilot-8938
-
-When the IT market hit a downturn, the old playbooks went useless. The rules had changed.
-
-A...
-
-[![Thumbnail](https://i4.ytimg.com/vi/omC9xa6G7u4/hqdefault.jpg)](https://www.youtube.com/shorts/omC9xa6G7u4)
-
-### They Called AI a Con. I Walked In Anyway.
-- **Format:** 🎬 Short
-- **Released:** 2026-08-28 20:42 UTC
-- **URL:** [https://www.youtube.com/shorts/OGB69NVn8ZU](https://www.youtube.com/shorts/OGB69NVn8ZU)
-- **Description:** 🚀 Join our AI Architect & Builder Community: https://www.skool.com/delivery-pilot-8938
-
-Someone called this an AI con. I walked in anyway.
-
-Abundance is a platform — and yes, the h...
-
-[![Thumbnail](https://i4.ytimg.com/vi/OGB69NVn8ZU/hqdefault.jpg)](https://www.youtube.com/shorts/OGB69NVn8ZU)

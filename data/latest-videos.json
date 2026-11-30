@@ -4,13 +4,35 @@
   "total": 15,
   "videos": [
     {
+      "id": "mJn4_SS80xc",
+      "title": "The 4 New Rules of the AI Economy",
+      "type": "Long Video",
+      "url": "https://www.youtube.com/watch?v=mJn4_SS80xc",
+      "published": "2026-11-28 22:30 UTC",
+      "date": "2026-11-28",
+      "views": 26,
+      "thumbnail": "https://i2.ytimg.com/vi/mJn4_SS80xc/hqdefault.jpg",
+      "description_snippet": "AI is rewriting who gets paid. In 1947, $65 of every $100 an American company earned went to the people doing the work. Today it's $53, the lowest ever recorded. Here are the 4 new..."
+    },
+    {
+      "id": "6aq1oz-cKhQ",
+      "title": "Reverse Engineer Any Video Into an AI-Ready Template | Delivery Pilot #Shorts",
+      "type": "Short",
+      "url": "https://www.youtube.com/shorts/6aq1oz-cKhQ",
+      "published": "2026-11-23 21:15 UTC",
+      "date": "2026-11-23",
+      "views": 54,
+      "thumbnail": "https://i3.ytimg.com/vi/6aq1oz-cKhQ/hqdefault.jpg",
+      "description_snippet": "What if you could reverse engineer any video editing style without spending hours setting up production tools?\n\nWe intake any video and output an AI-ready template (JSON blueprint)..."
+    },
+    {
       "id": "6alMTPb2Xtk",
       "title": "Rider, Driver or Pilot? How Junior Devs Ship 10\u00d7 Faster",
       "type": "Short",
       "url": "https://www.youtube.com/shorts/6alMTPb2Xtk",
       "published": "2026-11-21 11:51 UTC",
       "date": "2026-11-21",
-      "views": 22,
+      "views": 24,
       "thumbnail": "https://i3.ytimg.com/vi/6alMTPb2Xtk/hqdefault.jpg",
       "description_snippet": "Are you an AI Rider, Driver, or Pilot? Here is the difference:\n\n\ud83d\udeb2 **RIDER:** Copies chatbot answers and hopes they work. Range: Around the block.\n\ud83d\ude97 **DRIVER:** Hands on the wheel, ..."
     },
@@ -21,7 +43,7 @@
       "url": "https://www.youtube.com/watch?v=_tYzckEn6O8",
       "published": "2026-11-21 09:36 UTC",
       "date": "2026-11-21",
-      "views": 64,
+      "views": 594,
       "thumbnail": "https://i4.ytimg.com/vi/_tYzckEn6O8/hqdefault.jpg",
       "description_snippet": "\ud83d\udeb2 Riders get carried. \ud83d\ude97 Drivers get there. \u2708\ufe0f Pilots go the distance.\n\nIn 2027, there are three levels of working with AI in software engineering:\n\u2022 \ud83d\udeb2 Rider \u2014 copies answers from a..."
     },
@@ -32,7 +54,7 @@
       "url": "https://www.youtube.com/watch?v=LGbDImaufGI",
       "published": "2026-11-20 22:38 UTC",
       "date": "2026-11-20",
-      "views": 11,
+      "views": 13,
       "thumbnail": "https://i1.ytimg.com/vi/LGbDImaufGI/hqdefault.jpg",
       "description_snippet": "Closing a UK company means a lot of red tape. Every time I opened the HMRC site I had more questions than answers, so I used AI as support, and I still work with a licensed insolve..."
     },
@@ -43,7 +65,7 @@
       "url": "https://www.youtube.com/watch?v=u27o3jaoQnI",
       "published": "2026-11-17 23:32 UTC",
       "date": "2026-11-17",
-      "views": 84,
+      "views": 122,
       "thumbnail": "https://i2.ytimg.com/vi/u27o3jaoQnI/hqdefault.jpg",
       "description_snippet": "I built a live overlay app that acts as your personal real-time interview coach: it asks relevant interview questions, listens to your answers with speech-to-text, and uses a large..."
     },
@@ -65,7 +87,7 @@
       "url": "https://www.youtube.com/watch?v=fnKeTQYBHN8",
       "published": "2026-11-11 22:20 UTC",
       "date": "2026-11-11",
-      "views": 84,
+      "views": 113,
       "thumbnail": "https://i3.ytimg.com/vi/fnKeTQYBHN8/hqdefault.jpg",
       "description_snippet": "Claude just added new artifact types (Docs, Slides, Design, Data, and a Whiteboard / infinite canvas), but they did not show up on my account. In this video I go looking for the mi..."
     },
@@ -76,7 +98,7 @@
       "url": "https://www.youtube.com/shorts/rbWBJqBU1EY",
       "published": "2026-11-11 10:51 UTC",
       "date": "2026-11-11",
-      "views": 186,
+      "views": 188,
       "thumbnail": "https://i3.ytimg.com/vi/rbWBJqBU1EY/hqdefault.jpg",
       "description_snippet": "$200 a month for an AI sub? That's a car payment. \ud83d\ude97\n\nCheap models guess. Turn on the LSP (Language Server Protocol) in Kilo Code and the red squiggles go straight to the agent: wro..."
     },
@@ -120,7 +142,7 @@
       "url": "https://www.youtube.com/watch?v=fJjxujMASkQ",
       "published": "2026-09-13 23:13 UTC",
       "date": "2026-09-13",
-      "views": 348,
+      "views": 349,
       "thumbnail": "https://i3.ytimg.com/vi/fJjxujMASkQ/hqdefault.jpg",
       "description_snippet": "\ud83d\ude80 Join our AI Architect & Builder Community: https://www.skool.com/delivery-pilot-8938\n\nElon Musk just made a headline-grabbing prediction: within five years, as AI and humanoid ro..."
     },
@@ -131,7 +153,7 @@
       "url": "https://www.youtube.com/shorts/k9CHPa7eLoc",
       "published": "2026-09-12 11:54 UTC",
       "date": "2026-09-12",
-      "views": 54,
+      "views": 55,
       "thumbnail": "https://i4.ytimg.com/vi/k9CHPa7eLoc/hqdefault.jpg",
       "description_snippet": "Level up your career and stay ahead of the curve! \ud83d\ude80 Gain in-demand skills and earn your AI Certification with our step-by-step training.\n\n\ud83d\udc47 Join our Skool Community to get started:..."
     },
@@ -142,31 +164,9 @@
       "url": "https://www.youtube.com/watch?v=SFtoQKA9ZUA",
       "published": "2026-09-06 23:40 UTC",
       "date": "2026-09-06",
-      "views": 225,
+      "views": 226,
       "thumbnail": "https://i4.ytimg.com/vi/SFtoQKA9ZUA/hqdefault.jpg",
       "description_snippet": "\ud83d\udc49 Join the Delivery Pilot Community on Skool For the Full Course:\nhttps://www.skool.com/delivery-pilot-8938\n\nUnpredictable AI outputs, messy formatting, and hallucinated dates aren..."
-    },
-    {
-      "id": "omC9xa6G7u4",
-      "title": "Don't Blame Your Degree. Level Up Your AI Skills.",
-      "type": "Short",
-      "url": "https://www.youtube.com/shorts/omC9xa6G7u4",
-      "published": "2026-08-30 08:57 UTC",
-      "date": "2026-08-30",
-      "views": 41,
-      "thumbnail": "https://i4.ytimg.com/vi/omC9xa6G7u4/hqdefault.jpg",
-      "description_snippet": "\ud83d\ude80 Join our AI Architect & Builder Community: https://www.skool.com/delivery-pilot-8938\n\nWhen the IT market hit a downturn, the old playbooks went useless. The rules had changed.\n\nA..."
-    },
-    {
-      "id": "OGB69NVn8ZU",
-      "title": "They Called AI a Con. I Walked In Anyway.",
-      "type": "Short",
-      "url": "https://www.youtube.com/shorts/OGB69NVn8ZU",
-      "published": "2026-08-28 20:42 UTC",
-      "date": "2026-08-28",
-      "views": 148,
-      "thumbnail": "https://i4.ytimg.com/vi/OGB69NVn8ZU/hqdefault.jpg",
-      "description_snippet": "\ud83d\ude80 Join our AI Architect & Builder Community: https://www.skool.com/delivery-pilot-8938\n\nSomeone called this an AI con. I walked in anyway.\n\nAbundance is a platform \u2014 and yes, the h..."
     }
   ]
 }

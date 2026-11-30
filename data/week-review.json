@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "reviews": {
     "1": {
-      "status": "partly",
-      "statusLabel": "Partly on track",
-      "summary": "Week 1 ends tomorrow (Tue 24 Nov) and none of the 3 planned items has shipped: the n8n agent build (Wed) and the n8n loops Short (Sat) are still 'writing', and there is no record of whether Sunday's Skool clinic ran. No new video has been published since 21 Nov. The one bright spot is unplanned: the junior-dev J-Curve video went from 18 to 64 views in 2 days (about 32 a day), the fastest start of any recent upload. Publishing is steady, but the plan is not what is shipping.",
+      "status": "off",
+      "statusLabel": "Off plan (final)",
+      "summary": "Week 1 (18–24 Nov) is over: none of the 3 planned items shipped. The n8n agent build and the n8n loops Short have no matching upload, and there is no public record of the Skool clinic. What did publish was unplanned, including the Reverse Engineer Short on 23 Nov (54 views). The one big result is also unplanned: the junior-dev J-Curve video went from 64 views on 23 Nov to 594 on 30 Nov.",
       "checks": [
         {
           "result": "good",
@@ -49,39 +49,83 @@
         {
           "result": "unknown",
           "title": "Subscriber pace not measured",
-          "detail": "You need about 15 a week to reach 1,000 by 31 Mar 2027, but the count of 725 is hardcoded in analyze_past_performance.py and has not been re-measured. Treat it as unmeasured. Set YOUTUBE_API_KEY and run scripts/pull_youtube_stats.py."
+          "detail": "The count of 725 is hardcoded in analyze_past_performance.py and was not re-measured. The channel-page fetch was blocked again (HTTP 403), so treat it as unmeasured."
         }
       ],
       "next": [
         {
-          "when": "Sun 22 Nov (check)",
-          "title": "Confirm the Live Workflow Debugging Clinic ran",
-          "detail": "It was a fixed Sunday 13:30 commitment. If it ran, set it to 'done' in videos.json and save the recording to Skool. If not, say so and move it to Week 2 as a swap."
+          "when": "Done",
+          "title": "Week 1 closed",
+          "detail": "The n8n agent build and the n8n loops Short did not ship. Decide in the plan whether to drop them or re-slot them in a later week, swapping one item out to stay at 3."
+        }
+      ]
+    },
+    "2": {
+      "status": "partly",
+      "statusLabel": "Partly on track",
+      "summary": "Week 2 (25 Nov – 1 Dec) ends tomorrow. None of the 3 planned items has shipped: 'Managing 5 AI Coding Agents Concurrently' (Wed), '3 Terminal Tools Every Pilot Needs' (Fri) and the Coursera module (Sat) have no matching upload. One unplanned long video went out on Sat 28 Nov, 'The 4 New Rules of the AI Economy' (26 views after 2 days, 13 a day). Outside the plan, the J-Curve video from 21 Nov is now at 594 views, the best result of the comeback.",
+      "checks": [
+        {
+          "result": "good",
+          "title": "One upload per day held",
+          "detail": "The uploads on 23 Nov and 28 Nov were on separate days, so no same-day double upload since 21 Nov."
+        },
+        {
+          "result": "good",
+          "title": "The career long-form pillar is confirmed",
+          "detail": "'The UK Junior Dev Crash Is a J-Curve' has 594 views after 9 days (66 a day), against 135 for 'Become a Delivery Pilot' (about 6 a day over its life). Its title and description are unchanged, so the topic is carrying it."
+        },
+        {
+          "result": "bad",
+          "title": "None of the planned items shipped",
+          "detail": "Wednesday's long video and Friday's Short have no matching upload. Only Saturday's Coursera module could still ship by 1 Dec, and it can't be checked from public data."
+        },
+        {
+          "result": "warn",
+          "title": "The new long video is off to a slow start",
+          "detail": "'The 4 New Rules of the AI Economy' has 26 views after 2 days (13 a day). It is a data-led career take (Pillar 2), but it is too early to judge: re-check on 5 Dec at 7 days against 'Become a Delivery Pilot' (135 after 21 days)."
+        },
+        {
+          "result": "warn",
+          "title": "The newest Short is mid-pack",
+          "detail": "'Reverse Engineer Any Video Into an AI-Ready Template' has 54 views after 7 days. That is above the mindset Shorts (23–24) but far below the cheap-model tool Shorts (188 and 197)."
+        },
+        {
+          "result": "warn",
+          "title": "Unplanned work again",
+          "detail": "2 uploads this sprint week or just before it (23 and 28 Nov) were not in the plan. The plan and the uploads are still two different lists."
+        },
+        {
+          "result": "unknown",
+          "title": "Subscriber pace not measured",
+          "detail": "The count of 725 is hardcoded in analyze_past_performance.py and has not been re-measured. The Studio per-video and channel-page fetches were blocked (HTTP 403)."
+        }
+      ],
+      "next": [
+        {
+          "when": "Mon 30 Nov – Tue 1 Dec",
+          "title": "Ship the 3 Terminal Tools Short, or drop it",
+          "detail": "It is practical dev tooling (Pillar 1). If it can't go out by Tuesday, move it to Week 3 and swap one item out to stay at 3."
         },
         {
           "when": "Today",
-          "title": "Fix the junior-dev video's packaging",
-          "detail": "Retitle it (drop 'UK' and 'J-curve', add the Delivery Pilot outcome), rewrite the first 2 description lines, paste in the chapters, and pin the 90-day plan. All copy-paste text is on the Performance report."
+          "title": "Pull Shorts from the J-Curve video",
+          "detail": "It is the fastest-growing upload by far (594). Cut the 3 Shorts listed in its video review, one per day, each linking to the long video."
         },
         {
-          "when": "Today–Tue",
-          "title": "Finish the n8n agent build and publish it",
-          "detail": "It is the strongest item in the plan (value score 9/10). Publish it on its own day. Cut 'The 1 Mistake in n8n Loops' Short from the same recording instead of filming it separately."
+          "when": "Wed 2 Dec",
+          "title": "Make Week 3's RAG build a practical, cost-saving build",
+          "detail": "Builds and cheap-model tooling are the formats with proven views. Keep the long video on Wednesday and publish nothing else that day."
         },
         {
-          "when": "Week 2",
-          "title": "Swap in the format that's winning",
-          "detail": "Move 'My $10/Month Production AI Stack' (Week 4) into Week 2 Friday in place of '3 Terminal Tools Every Pilot Needs'. A swap keeps you at 3 per week."
+          "when": "Sat 5 Dec",
+          "title": "Judge the 4 New Rules video",
+          "detail": "Compare its views at 7 days with 'Become a Delivery Pilot' before deciding whether to make more AI-economy videos."
         },
         {
           "when": "Rule",
           "title": "Unplanned videos replace planned ones, they don't add to them",
-          "detail": "If an idea feels urgent, swap it for a planned item in videos.json so the week stays at 3. One upload per day, maximum."
-        },
-        {
-          "when": "Rule",
-          "title": "Log what ships",
-          "detail": "Set each item to 'done' in data/videos.json and fill in conversion.actual, so this page can score the week from the data."
+          "detail": "The WIP limit is 3 per week. Log what ships in videos.json so the review can match it to the plan."
         }
       ]
     }

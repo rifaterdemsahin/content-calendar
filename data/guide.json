@@ -298,8 +298,8 @@
       "change": "favorites: star button on every page and a Favorites menu in the top nav, saved to Azure"
     },
     "current-video.html": {
-      "at": "2026-11-23T07:26:43+00:00",
-      "change": "current video: CTA invites people to become Delivery Pilots; new call-to-action page linked to deliverypilot.net"
+      "at": "2026-11-23T13:19:22+00:00",
+      "change": "current video: six-scene storyboard sheet; wording says we are building SaaS tools for the community"
     },
     "delivery-pilot.html": {
       "at": "2026-11-23T07:26:43+00:00",
@@ -310,8 +310,8 @@
       "change": "favorites: star button on every page and a Favorites menu in the top nav, saved to Azure"
     },
     "expectations.html": {
-      "at": "2026-11-21T20:42:15+00:00",
-      "change": "fix(ci): quote deploy stamp step as a block scalar (YAML parse error)"
+      "at": "2026-11-21T21:31:49+00:00",
+      "change": "chat: add a quarterly report to reports menu"
     },
     "formats.html": {
       "at": "2026-11-22T07:45:14+00:00",
@@ -325,9 +325,13 @@
       "at": "2026-11-22T07:45:14+00:00",
       "change": "favorites: star button on every page and a Favorites menu in the top nav, saved to Azure"
     },
+    "image-skill.html": {
+      "at": "2026-11-23T08:36:34+00:00",
+      "change": "image skill: default to FLUX-2-pro (about $0.015 an image); storyboard sheet on the current video page"
+    },
     "index.html": {
-      "at": "2026-11-23T07:26:43+00:00",
-      "change": "current video: CTA invites people to become Delivery Pilots; new call-to-action page linked to deliverypilot.net"
+      "at": "2026-11-23T08:28:40+00:00",
+      "change": "current video: show the generated image; image skill how-to page"
     },
     "inspiration.html": {
       "at": "2026-11-22T07:45:14+00:00",
@@ -370,8 +374,8 @@
       "change": "favorites: star button on every page and a Favorites menu in the top nav, saved to Azure"
     },
     "requirements.html": {
-      "at": "2026-11-21T20:42:15+00:00",
-      "change": "fix(ci): quote deploy stamp step as a block scalar (YAML parse error)"
+      "at": "2026-11-21T21:31:49+00:00",
+      "change": "chat: add a quarterly report to reports menu"
     },
     "research.html": {
       "at": "2026-11-22T07:45:14+00:00",

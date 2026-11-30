@@ -1,94 +1,94 @@
 {
-  "updated": "2026-11-23",
-  "source": "scripts/fetch_latest_videos.py (RSS views) + scripts/analyze_past_performance.py, run 2026-11-23 (compared with the 2026-11-21 snapshot). The Studio per-video and channel-page fetches were blocked this run (HTTP 403 from the proxy), so older catalogue totals are carried over, not freshly measured.",
-  "headline": "Two pillars still work, and this week's data backs it: the cheap-model tool Shorts (197 and 186 views, about 3.7× the 52-view average of your other 6 recent Shorts) and the junior-dev career long-form, which went from 18 to 64 views in 2 days. Mindset Shorts and narrow commentary are still at 11–24 views. No new upload since 21 Nov.",
+  "updated": "2026-11-30",
+  "source": "scripts/fetch_latest_videos.py (RSS views) + scripts/analyze_past_performance.py, run 2026-11-30 (compared with the 2026-11-23 snapshot). The RSS fetch worked. The Studio per-video and channel-page fetches were blocked this run (HTTP 403 from the proxy), so older catalogue totals and the subscriber count (725) are carried over, not freshly measured.",
+  "headline": "The career long-form pillar just proved itself: the junior-dev J-Curve video went from 64 views on 23 Nov to 594 on 30 Nov, with its title and description unchanged. The cheap-model tool Shorts (197 and 188) are still about 5.3× the 36-view average of your other 5 recent Shorts. Two new uploads, a long video (26 views) and a Short (54), are too early or too weak to change the picture. Nothing from the sprint plan has shipped.",
   "findings": [
     {
       "tag": "Winner",
-      "title": "Cheap-model tool Shorts are your best format right now",
-      "detail": "'Make DeepSeek work like a frontier model in Kilo CLI' (197) and 'Don't Pay $200: Give Your Cheap AI Model Glasses' (186) are still the two most-watched recent uploads. Your other 6 recent Shorts average 52 views (312 views in total), so the pair is about 3.7× higher. Mindset ones get 22–24."
-    },
-    {
-      "tag": "Pattern",
-      "title": "Timely Claude fix video has flattened",
-      "detail": "'Claude Whiteboards Missing?' is at 84 views, up only +2 since 21 Nov (82). It grew fastest in its first days and has now levelled off; time-sensitive search videos peak early, so publish within 48h."
+      "title": "The junior-dev Delivery Pilot video is now the best of the comeback",
+      "detail": "594 views after 9 days (66 a day), up from 64 on 23 Nov. 'Become a Delivery Pilot' has 135 after 21 days, and 'Elon Says Work Is Ending' has 349 after about 2.5 months. It got there with the original title and description, so the topic and hook are doing the work. Packaging fixes could still help, and the 7-day mark (28 Nov) was not captured in a snapshot, so only today's total is certain."
     },
     {
       "tag": "Winner",
-      "title": "The Interview Overlay video is a solid grower, now slowing",
-      "detail": "76 views on 21 Nov, 84 on 23 Nov: +8 in 2 days (about 4 a day), down from about 20 a day last week. It is still a good result for a job-seeker build and matches your all-time #1 (LinkedIn job hunt AI, 553). Cut Shorts from it while it is warm."
+      "title": "Cheap-model tool Shorts are still your best Short format",
+      "detail": "'Make DeepSeek work like a frontier model in Kilo CLI' (197) and 'Don't Pay $200: Give Your Cheap AI Model Glasses' (188) are the two most-watched recent Shorts. Your other 5 recent Shorts average 36 views (180 in total), so the pair (192.5 average) is about 5.3× higher."
+    },
+    {
+      "tag": "Pattern",
+      "title": "Interview Overlay and Claude Whiteboards are still growing slowly",
+      "detail": "The Interview Overlay video went from 84 to 122 views (+38 in 7 days, about 5 a day). 'Claude Whiteboards Missing?' went from 84 to 113 (+29, about 4 a day). Both are still adding views a week after the earlier measurement, unlike the older catalogue."
     },
     {
       "tag": "Weak",
-      "title": "Mindset Shorts and narrow commentary get passed over",
-      "detail": "'Rider, Driver or Pilot?' (22), 'AI Has No Values. You Do.' (23), 'Stuck in Red Tape?' (11) and 'AI Doesn't Read Words' (24). Big-picture takes work as long-form with a data-backed, contrarian hook ('Elon Says Work Is Ending. The Data Says Otherwise.' 348; 'Become a Delivery Pilot' 135), not as 45-second Shorts or on niche angles."
-    },
-    {
-      "tag": "Winner",
-      "title": "The junior-dev Delivery Pilot video is off to the best start of the week",
-      "detail": "It went from 18 views on 21 Nov to 64 on 23 Nov (+46 in 2 days, about 32 a day), versus 'Become a Delivery Pilot' at 135 after 14 days (about 10 a day). Judge it properly at 7 days (28 Nov). The title still narrows it to the UK; YouTube's framing (Delivery Pilot roles in 2027) is broader, so fixing the packaging could help it further."
+      "title": "Mindset Shorts and narrow commentary are still at the bottom",
+      "detail": "'Rider, Driver or Pilot?' (24), 'AI Has No Values. You Do.' (23), 'AI Doesn't Read Words' (24) and 'Stuck in Red Tape?' (13) are all under 25 views. The same Delivery Pilot idea as a data-led long video has 594."
     },
     {
       "tag": "Pattern",
-      "title": "Two uploads on the same day split the audience",
-      "detail": "On Nov 10, 11 and 21 you published two videos each day. On 21 Nov the Short (22) trailed the long video (64) by a wide margin, as on the earlier days. There has been no double-upload since. A small channel gets one push from YouTube per upload."
+      "title": "The newest uploads are still early",
+      "detail": "'The 4 New Rules of the AI Economy' (long, 28 Nov) has 26 views after 2 days (13 a day), and 'Reverse Engineer Any Video Into an AI-Ready Template' (Short, 23 Nov) has 54 after 7 days. Judge the long video at 7 days, on 5 Dec."
+    },
+    {
+      "tag": "Pattern",
+      "title": "No same-day double uploads since 21 Nov",
+      "detail": "The 23 Nov Short and the 28 Nov long video went out on separate days. That is the one habit from the plan that held."
     },
     {
       "tag": "Pattern",
       "title": "Your back catalogue is flat",
-      "detail": "Of the 5 videos older than 2 months in the latest 15, none gained a view since 21 Nov. Old videos get no search traffic, so new uploads and Shorts do all the work."
+      "detail": "The 3 videos from September in the latest 15 gained 1 view each at most since the last run (349, 55 and 226). Old videos get no search traffic, so new uploads and Shorts do all the work."
     },
     {
       "tag": "Data gap",
       "title": "We only see view counts",
-      "detail": "The subscriber count (725) is hardcoded in analyze_past_performance.py and has not been re-measured, so don't read it as fresh. This run, the Studio per-video fetch and channel-page scrape were blocked (HTTP 403), so catalogue totals are only updated from RSS for the newest 15. The 18 Nov Studio export has views and comments, but no CTR, retention or subscribers-per-video. YOUTUBE_API_KEY is not set, so pull_youtube_stats.py could not run."
+      "detail": "The subscriber count (725) is hardcoded in analyze_past_performance.py and has not been re-measured, so don't read it as fresh. The Studio per-video fetch and channel-page scrape were blocked again (HTTP 403), so catalogue totals only update for the newest 15 from RSS. YOUTUBE_API_KEY is not set, so there is no CTR, retention or subscribers-per-video."
     }
   ],
   "actions": [
     {
-      "when": "Tue 24 Nov",
-      "title": "Publish the n8n agent build on Wednesday, on its own day",
-      "detail": "Nothing has shipped from the Week 1 plan. Publish the n8n build Wednesday 25 Nov, no other upload that day. This is a practical build, your strongest type."
+      "when": "Today",
+      "title": "Cut Shorts from the J-Curve video",
+      "detail": "It is your fastest-growing upload (594). Publish the 3 Shorts listed in its video review on separate days, each pointing to the long video. Repurpose what is working before making something new."
     },
     {
       "when": "Today",
-      "title": "Fix the J-Curve video's packaging while it is growing",
-      "detail": "It has 64 views and is growing, so improving the title and first 2 description lines now compounds. All copy-paste text is in its video review below."
+      "title": "Apply the packaging fixes to the J-Curve video now",
+      "detail": "The title and description are unchanged. Pin the 90-day plan and add chapters while it is growing. All copy-paste text is in its video review below."
+    },
+    {
+      "when": "Tue 1 Dec",
+      "title": "Ship one practical Short, not a mindset one",
+      "detail": "Week 2's '3 Terminal Tools Every Pilot Needs' is the right shape (practical dev tooling). Use the cheap-model hook structure: 'Don't pay $X…'. Publish nothing else that day."
     },
     {
       "when": "This week",
       "title": "Turn the cheap-model Shorts into a series",
-      "detail": "Film 3 more in the same shape: '[cheap model] + [one tool trick] = frontier results'. Ideas: Qwen/GLM in Kilo Code, MCP tools for a cheap model, a context-file trick that cuts tokens. Same hook structure: 'Don't pay $X…'."
+      "detail": "Film 3 more in the same shape: '[cheap model] + [one tool trick] = frontier results'. Ideas: Qwen/GLM in Kilo Code, MCP tools for a cheap model, a context-file trick that cuts tokens."
     },
     {
-      "when": "This week",
+      "when": "Wed 2 Dec",
       "title": "Make the parent long-form for that series",
-      "detail": "Make 'Frontier-level AI coding for under $10/month (full setup)' next Wednesday's video. Link it from all the cheap-model Shorts and pin it. That turns Short viewers into watch time."
+      "detail": "Consider swapping Week 3's RAG build for 'Frontier-level AI coding for under $10 a month (full setup)', then link it from every cheap-model Short. That swap keeps you at 3 videos for the week."
     },
     {
-      "when": "This week",
-      "title": "Cut Shorts from the two videos that are moving",
-      "detail": "Pull 2 Shorts from the Interview Overlay video (the live coaching moment, and the setup in 45s), 1 from Claude Whiteboards (the fix) and 1 from the J-Curve video (the data hook). Repurpose what is working before making something new."
+      "when": "Sat 5 Dec",
+      "title": "Judge 'The 4 New Rules of the AI Economy'",
+      "detail": "Compare its views at 7 days with 'Become a Delivery Pilot' (135 after 21 days). If it is far behind, the topic is fine but the packaging needs another look."
     },
     {
       "when": "Ongoing",
       "title": "One upload per day, maximum",
-      "detail": "Never publish two videos on the same day. Space Shorts at least 24h apart and keep long-form on Wednesday so each upload gets its own push."
+      "detail": "Space Shorts at least 24h apart and keep long-form on Wednesday so each upload gets its own push."
     },
     {
       "when": "Ongoing",
-      "title": "Use search-style titles for timely topics",
-      "detail": "When Claude, Kilo or DeepSeek ships something, publish within 48h with a problem-first title ('X missing?', 'X not working?', 'X vs Y for $0'). This is the only thing growing without help."
-    },
-    {
-      "when": "Ongoing",
-      "title": "Put Delivery Pilot inside the tool videos",
-      "detail": "Stop making standalone mindset Shorts. Use the Pilot framing as the closing line of a practical video, where it lands with people who already got value."
+      "title": "Put Delivery Pilot inside the data-led and tool videos",
+      "detail": "Stop making standalone mindset Shorts. The same idea earned 594 views as a data-led long video."
     },
     {
       "when": "Fix",
       "title": "Measure what matters",
-      "detail": "Make the analysis script read the live subscriber count and keep a dated snapshot each run so growth is tracked automatically. Export CTR and retention from YouTube Studio into data/studio/ so this page can rank by retention, not just views."
+      "detail": "Make the analysis script read the live subscriber count and keep a dated snapshot each run, including mid-week views for judge dates. Export CTR and retention from YouTube Studio into data/studio/."
     }
   ],
   "youtubeAi": {
@@ -125,7 +125,7 @@
         "title": "Why junior developer jobs are shifting toward AI Delivery Pilot roles in 2027",
         "rating": "Very likely",
         "status": "Made: _tYzckEn6O8 (published 21 Nov)",
-        "verdict": "Made after the analysis. Strong content, weak packaging: see the video review below. Retitle it toward YouTube's framing, add chapters and a pinned 90-day plan, then judge it on 28 Nov against about 11 views/day."
+        "verdict": "Made after the analysis, and it is now the best result of the comeback: 594 views after 9 days (30 Nov). Packaging fixes are still unapplied: see the video review below."
       },
       {
         "title": "Stop wasting context windows: a lean multi-agent coding workflow",
@@ -148,14 +148,14 @@
       "reviewedOn": "2026-11-21",
       "stats": {
         "duration": "10:17",
-        "views": 64,
+        "views": 594,
         "likes": 2,
         "comments": 1,
-        "ageDays": 2
+        "ageDays": 9
       },
       "verdict": "good",
       "verdictLabel": "Strong video, weak packaging",
-      "summary": "Following YouTube's advice was the right call. This is your best-researched career take: a data-led, contrarian hook, which is the same shape as 'Elon Says Work Is Ending. The Data Says Otherwise.' (348). The problem is packaging. The title sells a UK economics story (J-curve), the description sells Rider/Driver/Pilot and COBALTS, and the most useful part for the viewer, the 90-day plan, doesn't start until 8:35. Early engagement is healthy: 2 likes on 19 views (about 10%). Fix the packaging before judging the views.",
+      "summary": "Following YouTube's advice was the right call. This is your best-researched career take: a data-led, contrarian hook, which is the same shape as 'Elon Says Work Is Ending. The Data Says Otherwise.' (348). The problem is packaging. The title sells a UK economics story (J-curve), the description sells Rider/Driver/Pilot and COBALTS, and the most useful part for the viewer, the 90-day plan, doesn't start until 8:35. Early engagement is healthy: 2 likes on 19 views (about 10%). Update 30 Nov: it reached 594 views without the fixes, so apply them now to push further.",
       "strengths": [
         "Strong opening hook: 'UK entry-level roles are down by about half. So why am I more optimistic than ever?' That's a contrarian claim backed by data in the first 5 seconds.",
         "Credible sources (SignalFire, a Harvard study of 62M workers, Brynjolfsson's productivity J-curve, the Linux Foundation, IBM, Cognizant, Cloudflare) and honest caveats: 'a model, not a promise', interest rates, and the IBM disclosure.",
@@ -197,7 +197,8 @@
           "detail": "Rider/Driver/Pilot plus COBALTS plus the 90-day plan is enough for three videos. Keeping one per video also gives you more videos for your strongest pillar."
         }
       ],
-      "judgeOn": "2026-11-28: after 7 days, compare views/day with 'Become a Delivery Pilot' (about 11 views/day). If it's lower after the retitle, the topic is fine and the packaging needs another pass."
+      "judgeOn": "2026-11-28: after 7 days, compare views/day with 'Become a Delivery Pilot' (about 11 views/day). If it's lower after the retitle, the topic is fine and the packaging needs another pass.",
+      "judgeOutcome": "2026-11-30: 594 views after 9 days (66 a day, about 6× the roughly 11 views/day benchmark of 'Become a Delivery Pilot'). The 28 Nov snapshot was not captured, so the 7-day figure is unknown. The title and description were not changed, so the topic and data-led hook are doing the work. The packaging fixes below are still unapplied and are the cheapest next step."
     }
   ]
 }
