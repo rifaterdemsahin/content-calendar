@@ -2,27 +2,27 @@
   "channel": "@RifatErdemSahin",
   "subscribers": 725,
   "total_videos_analyzed": 40,
-  "total_views_recorded": 7249,
+  "total_views_recorded": 7334,
   "long_form_count": 30,
-  "long_form_views": 6349,
+  "long_form_views": 6426,
   "shorts_count": 10,
-  "shorts_views": 900,
-  "average_views_per_video": 181.2,
-  "average_views_long_form": 211.6,
-  "average_views_shorts": 90.0,
+  "shorts_views": 908,
+  "average_views_per_video": 183.3,
+  "average_views_long_form": 214.2,
+  "average_views_shorts": 90.8,
   "topic_views_distribution": {
-    "AI Agents & Automation": 1617,
-    "Delivery Pilot & Career Mindset": 1822,
-    "RAG & Knowledge Bases": 210,
-    "Developer Tooling & IDE": 445
+    "AI Agents & Automation": 1619,
+    "Delivery Pilot & Career Mindset": 1898,
+    "RAG & Knowledge Bases": 110,
+    "Developer Tooling & IDE": 464
   },
   "top_performing_videos": [
     {
       "id": "_tYzckEn6O8",
       "title": "The UK Junior Dev Crash Is a J-Curve (And Here's the Upswing)",
       "type": "Long Video",
-      "views": 594,
-      "time_ago": "8d ago",
+      "views": 602,
+      "time_ago": "2w ago",
       "url": "https://www.youtube.com/watch?v=_tYzckEn6O8",
       "thumbnail": "https://i.ytimg.com/vi/_tYzckEn6O8/hqdefault.jpg"
     },
@@ -30,7 +30,7 @@
       "id": "qNJpDJ8yHu8",
       "title": "How to Build an AI to Automate LinkedIn Job Hunt",
       "type": "Long Video",
-      "views": 553,
+      "views": 554,
       "time_ago": "1y ago",
       "url": "https://www.youtube.com/watch?v=qNJpDJ8yHu8",
       "thumbnail": "https://i.ytimg.com/vi/qNJpDJ8yHu8/hqdefault.jpg"
@@ -39,7 +39,7 @@
       "id": "yI5BIb74kVI",
       "title": "AI No-Code: Build Your Own AI Solutions (Step-by-Step)",
       "type": "Long Video",
-      "views": 455,
+      "views": 456,
       "time_ago": "8mo ago",
       "url": "https://www.youtube.com/watch?v=yI5BIb74kVI",
       "thumbnail": "https://i.ytimg.com/vi/yI5BIb74kVI/hqdefault.jpg"
@@ -48,7 +48,7 @@
       "id": "c1UotPbvKoQ",
       "title": "The Agentic Era: How to Build a Digital Workforce & Close the AI Skill Gap",
       "type": "Long Video",
-      "views": 421,
+      "views": 422,
       "time_ago": "9mo ago",
       "url": "https://www.youtube.com/watch?v=c1UotPbvKoQ",
       "thumbnail": "https://i.ytimg.com/vi/c1UotPbvKoQ/hqdefault.jpg"
@@ -57,7 +57,7 @@
       "id": "IYgcXAZkevY",
       "title": "How to Actually Learn AI: The Visual Construction Method Nobody Teaches",
       "type": "Long Video",
-      "views": 384,
+      "views": 385,
       "time_ago": "1y ago",
       "url": "https://www.youtube.com/watch?v=IYgcXAZkevY",
       "thumbnail": "https://i.ytimg.com/vi/IYgcXAZkevY/hqdefault.jpg"
@@ -113,8 +113,8 @@
       "id": "_tYzckEn6O8",
       "title": "The UK Junior Dev Crash Is a J-Curve (And Here's the Upswing)",
       "type": "Long Video",
-      "views": 594,
-      "time_ago": "8d ago",
+      "views": 602,
+      "time_ago": "2w ago",
       "url": "https://www.youtube.com/watch?v=_tYzckEn6O8",
       "thumbnail": "https://i.ytimg.com/vi/_tYzckEn6O8/hqdefault.jpg"
     },
@@ -122,7 +122,7 @@
       "id": "qNJpDJ8yHu8",
       "title": "How to Build an AI to Automate LinkedIn Job Hunt",
       "type": "Long Video",
-      "views": 553,
+      "views": 554,
       "time_ago": "1y ago",
       "url": "https://www.youtube.com/watch?v=qNJpDJ8yHu8",
       "thumbnail": "https://i.ytimg.com/vi/qNJpDJ8yHu8/hqdefault.jpg"
@@ -131,7 +131,7 @@
       "id": "yI5BIb74kVI",
       "title": "AI No-Code: Build Your Own AI Solutions (Step-by-Step)",
       "type": "Long Video",
-      "views": 455,
+      "views": 456,
       "time_ago": "8mo ago",
       "url": "https://www.youtube.com/watch?v=yI5BIb74kVI",
       "thumbnail": "https://i.ytimg.com/vi/yI5BIb74kVI/hqdefault.jpg"
@@ -140,7 +140,7 @@
       "id": "c1UotPbvKoQ",
       "title": "The Agentic Era: How to Build a Digital Workforce & Close the AI Skill Gap",
       "type": "Long Video",
-      "views": 421,
+      "views": 422,
       "time_ago": "9mo ago",
       "url": "https://www.youtube.com/watch?v=c1UotPbvKoQ",
       "thumbnail": "https://i.ytimg.com/vi/c1UotPbvKoQ/hqdefault.jpg"
@@ -149,7 +149,7 @@
       "id": "IYgcXAZkevY",
       "title": "How to Actually Learn AI: The Visual Construction Method Nobody Teaches",
       "type": "Long Video",
-      "views": 384,
+      "views": 385,
       "time_ago": "1y ago",
       "url": "https://www.youtube.com/watch?v=IYgcXAZkevY",
       "thumbnail": "https://i.ytimg.com/vi/IYgcXAZkevY/hqdefault.jpg"
@@ -203,8 +203,8 @@
       "id": "Frty5ICAdOo",
       "title": "The New Professional Standard: Navigating the AI Career Shift",
       "type": "Long Video",
-      "views": 238,
-      "time_ago": "9mo ago",
+      "views": 239,
+      "time_ago": "10mo ago",
       "url": "https://www.youtube.com/watch?v=Frty5ICAdOo",
       "thumbnail": "https://i.ytimg.com/vi/Frty5ICAdOo/hqdefault.jpg"
     },
@@ -213,7 +213,7 @@
       "title": "How to Turn Unpredictable AI Outputs into Production-Ready Code | Certified AI Associate Module 1.1",
       "type": "Long Video",
       "views": 226,
-      "time_ago": "2mo ago",
+      "time_ago": "3mo ago",
       "url": "https://www.youtube.com/watch?v=SFtoQKA9ZUA",
       "thumbnail": "https://i.ytimg.com/vi/SFtoQKA9ZUA/hqdefault.jpg"
     },
@@ -221,7 +221,7 @@
       "id": "bsH-vBGNERE",
       "title": "10x Your Interview Rate: The ChatGPT + GitHub CV System Recruiters LOVE Tailored Resume in 2 Minutes",
       "type": "Long Video",
-      "views": 219,
+      "views": 220,
       "time_ago": "1y ago",
       "url": "https://www.youtube.com/watch?v=bsH-vBGNERE",
       "thumbnail": "https://i.ytimg.com/vi/bsH-vBGNERE/hqdefault.jpg"
@@ -230,7 +230,7 @@
       "id": "s1nD2loqPso",
       "title": "Make DeepSeek work like a frontier model in Kilo CLI",
       "type": "Short",
-      "views": 197,
+      "views": 198,
       "time_ago": "Recent",
       "url": "https://www.youtube.com/shorts/s1nD2loqPso",
       "thumbnail": "https://i.ytimg.com/vi/s1nD2loqPso/hqdefault.jpg"
@@ -252,6 +252,24 @@
       "time_ago": "3mo ago",
       "url": "https://www.youtube.com/watch?v=yFxHseG1_F0",
       "thumbnail": "https://i.ytimg.com/vi/yFxHseG1_F0/hqdefault.jpg"
+    },
+    {
+      "id": "MTEB_pzcwBI",
+      "title": "How Close Is Local AI to Claude? (And My Hybrid Plan)",
+      "type": "Long Video",
+      "views": 164,
+      "time_ago": "1d ago",
+      "url": "https://www.youtube.com/watch?v=MTEB_pzcwBI",
+      "thumbnail": "https://i.ytimg.com/vi/MTEB_pzcwBI/hqdefault.jpg"
+    },
+    {
+      "id": "u27o3jaoQnI",
+      "title": "This AI Overlay Coaches You Through Job Interviews in Real Time",
+      "type": "Long Video",
+      "views": 164,
+      "time_ago": "2w ago",
+      "url": "https://www.youtube.com/watch?v=u27o3jaoQnI",
+      "thumbnail": "https://i.ytimg.com/vi/u27o3jaoQnI/hqdefault.jpg"
     },
     {
       "id": "pUf8wGV2NBU",
@@ -293,19 +311,19 @@
       "id": "VOtlOfpXVU8",
       "title": "Become a Delivery Pilot: Why AI Is Building AI (and What to Do About It)",
       "type": "Long Video",
-      "views": 135,
-      "time_ago": "2w ago",
+      "views": 137,
+      "time_ago": "3w ago",
       "url": "https://www.youtube.com/watch?v=VOtlOfpXVU8",
       "thumbnail": "https://i.ytimg.com/vi/VOtlOfpXVU8/hqdefault.jpg"
     },
     {
-      "id": "u27o3jaoQnI",
-      "title": "This AI Overlay Coaches You Through Job Interviews in Real Time",
+      "id": "fnKeTQYBHN8",
+      "title": "Claude Whiteboards Missing? Why You Can't See the New Artifact Types (and the Fix)",
       "type": "Long Video",
-      "views": 125,
-      "time_ago": "12d ago",
-      "url": "https://www.youtube.com/watch?v=u27o3jaoQnI",
-      "thumbnail": "https://i.ytimg.com/vi/u27o3jaoQnI/hqdefault.jpg"
+      "views": 132,
+      "time_ago": "3w ago",
+      "url": "https://www.youtube.com/watch?v=fnKeTQYBHN8",
+      "thumbnail": "https://i.ytimg.com/vi/fnKeTQYBHN8/hqdefault.jpg"
     },
     {
       "id": "fxj1orsKpYM",
@@ -317,31 +335,13 @@
       "thumbnail": "https://i.ytimg.com/vi/fxj1orsKpYM/hqdefault.jpg"
     },
     {
-      "id": "2EVPwgi8NZA",
-      "title": "10 AI Tips to Learn Faster and Execute Like a Pro",
+      "id": "mJn4_SS80xc",
+      "title": "The 4 New Rules of the AI Economy",
       "type": "Long Video",
-      "views": 121,
-      "time_ago": "2y ago",
-      "url": "https://www.youtube.com/watch?v=2EVPwgi8NZA",
-      "thumbnail": "https://i.ytimg.com/vi/2EVPwgi8NZA/hqdefault.jpg"
-    },
-    {
-      "id": "fnKeTQYBHN8",
-      "title": "Claude Whiteboards Missing? Why You Can't See the New Artifact Types (and the Fix)",
-      "type": "Long Video",
-      "views": 113,
-      "time_ago": "2w ago",
-      "url": "https://www.youtube.com/watch?v=fnKeTQYBHN8",
-      "thumbnail": "https://i.ytimg.com/vi/fnKeTQYBHN8/hqdefault.jpg"
-    },
-    {
-      "id": "MnYEZWflHDs",
-      "title": "\ud83d\ude80 Mastering Self-Learning: How to Fail, Learn, & Leverage AI for Success! \ud83d\udca1 | Ultimate Growth Guide",
-      "type": "Long Video",
-      "views": 100,
-      "time_ago": "2y ago",
-      "url": "https://www.youtube.com/watch?v=MnYEZWflHDs",
-      "thumbnail": "https://i.ytimg.com/vi/MnYEZWflHDs/hqdefault.jpg"
+      "views": 120,
+      "time_ago": "8d ago",
+      "url": "https://www.youtube.com/watch?v=mJn4_SS80xc",
+      "thumbnail": "https://i.ytimg.com/vi/mJn4_SS80xc/hqdefault.jpg"
     },
     {
       "id": "F8IBooe3bXY",
@@ -371,13 +371,13 @@
       "thumbnail": "https://i.ytimg.com/vi/E52uDnN5FB0/hqdefault.jpg"
     },
     {
-      "id": "WK66w51UMrs",
-      "title": "Turn AI Into Your Personal Accountability Partner",
-      "type": "Long Video",
-      "views": 69,
-      "time_ago": "2y ago",
-      "url": "https://www.youtube.com/watch?v=WK66w51UMrs",
-      "thumbnail": "https://i.ytimg.com/vi/WK66w51UMrs/hqdefault.jpg"
+      "id": "6aq1oz-cKhQ",
+      "title": "Reverse Engineer Any Video Into an AI-Ready Template | Delivery Pilot #Shorts",
+      "type": "Short",
+      "views": 60,
+      "time_ago": "Recent",
+      "url": "https://www.youtube.com/shorts/6aq1oz-cKhQ",
+      "thumbnail": "https://i.ytimg.com/vi/6aq1oz-cKhQ/hqdefault.jpg"
     },
     {
       "id": "27jXA2V2Zio",
@@ -407,31 +407,22 @@
       "thumbnail": "https://i.ytimg.com/vi/3VgRz5GeYDA/hqdefault.jpg"
     },
     {
-      "id": "6aq1oz-cKhQ",
-      "title": "Reverse Engineer Any Video Into an AI-Ready Template | Delivery Pilot #Shorts",
-      "type": "Short",
-      "views": 54,
-      "time_ago": "Recent",
-      "url": "https://www.youtube.com/shorts/6aq1oz-cKhQ",
-      "thumbnail": "https://i.ytimg.com/vi/6aq1oz-cKhQ/hqdefault.jpg"
-    },
-    {
       "id": "omC9xa6G7u4",
       "title": "Don't Blame Your Degree. Level Up Your AI Skills.",
       "type": "Short",
-      "views": 42,
+      "views": 43,
       "time_ago": "Recent",
       "url": "https://www.youtube.com/shorts/omC9xa6G7u4",
       "thumbnail": "https://i.ytimg.com/vi/omC9xa6G7u4/hqdefault.jpg"
     },
     {
-      "id": "mJn4_SS80xc",
-      "title": "The 4 New Rules of the AI Economy",
+      "id": "RJZX44-IFBs",
+      "title": "Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules",
       "type": "Long Video",
-      "views": 26,
-      "time_ago": "1d ago",
-      "url": "https://www.youtube.com/watch?v=mJn4_SS80xc",
-      "thumbnail": "https://i.ytimg.com/vi/mJn4_SS80xc/hqdefault.jpg"
+      "views": 25,
+      "time_ago": "3d ago",
+      "url": "https://www.youtube.com/watch?v=RJZX44-IFBs",
+      "thumbnail": "https://i.ytimg.com/vi/RJZX44-IFBs/hqdefault.jpg"
     },
     {
       "id": "6alMTPb2Xtk",
@@ -465,9 +456,18 @@
       "title": "Stuck in Red Tape? How I Use AI When a Process Gets Confusing",
       "type": "Long Video",
       "views": 13,
-      "time_ago": "9d ago",
+      "time_ago": "2w ago",
       "url": "https://www.youtube.com/watch?v=LGbDImaufGI",
       "thumbnail": "https://i.ytimg.com/vi/LGbDImaufGI/hqdefault.jpg"
+    },
+    {
+      "id": "ClPn5a1IfP8",
+      "title": "Ben Affleck Called AI's Next Move 13 Months Early",
+      "type": "Long Video",
+      "views": 10,
+      "time_ago": "5d ago",
+      "url": "https://www.youtube.com/watch?v=ClPn5a1IfP8",
+      "thumbnail": "https://i.ytimg.com/vi/ClPn5a1IfP8/hqdefault.jpg"
     }
   ]
 }

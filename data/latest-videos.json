@@ -4,13 +4,46 @@
   "total": 15,
   "videos": [
     {
+      "id": "MTEB_pzcwBI",
+      "title": "How Close Is Local AI to Claude? (And My Hybrid Plan)",
+      "type": "Long Video",
+      "url": "https://www.youtube.com/watch?v=MTEB_pzcwBI",
+      "published": "2026-12-05 19:00 UTC",
+      "date": "2026-12-05",
+      "views": 164,
+      "thumbnail": "https://i2.ytimg.com/vi/MTEB_pzcwBI/hqdefault.jpg",
+      "description_snippet": "A used graphics card now codes like Claude did 18 months ago, but a $22,299 Mac still scores below Claude's cheapest model. So how close is local AI, really? Not one number: three ..."
+    },
+    {
+      "id": "RJZX44-IFBs",
+      "title": "Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules",
+      "type": "Long Video",
+      "url": "https://www.youtube.com/watch?v=RJZX44-IFBs",
+      "published": "2026-12-03 19:00 UTC",
+      "date": "2026-12-03",
+      "views": 25,
+      "thumbnail": "https://i3.ytimg.com/vi/RJZX44-IFBs/hqdefault.jpg",
+      "description_snippet": "Tony Robbins warned that by 2027, artificial intelligence and fleet-learned robotics will fracture traditional career ladders\u2014and the biggest shock isn't just lost paychecks, it's ..."
+    },
+    {
+      "id": "ClPn5a1IfP8",
+      "title": "The Remix Engine: What Ben Affleck Got Right About AI",
+      "type": "Long Video",
+      "url": "https://www.youtube.com/watch?v=ClPn5a1IfP8",
+      "published": "2026-12-01 19:00 UTC",
+      "date": "2026-12-01",
+      "views": 10,
+      "thumbnail": "https://i4.ytimg.com/vi/ClPn5a1IfP8/hqdefault.jpg",
+      "description_snippet": "In November 2024, Ben Affleck explained AI better than most experts: a library of vectors of meaning, plus transformers that interpret context. Thirteen months later, Disney licens..."
+    },
+    {
       "id": "mJn4_SS80xc",
       "title": "The 4 New Rules of the AI Economy",
       "type": "Long Video",
       "url": "https://www.youtube.com/watch?v=mJn4_SS80xc",
       "published": "2026-11-28 22:30 UTC",
       "date": "2026-11-28",
-      "views": 26,
+      "views": 120,
       "thumbnail": "https://i2.ytimg.com/vi/mJn4_SS80xc/hqdefault.jpg",
       "description_snippet": "AI is rewriting who gets paid. In 1947, $65 of every $100 an American company earned went to the people doing the work. Today it's $53, the lowest ever recorded. Here are the 4 new..."
     },
@@ -21,7 +54,7 @@
       "url": "https://www.youtube.com/shorts/6aq1oz-cKhQ",
       "published": "2026-11-23 21:15 UTC",
       "date": "2026-11-23",
-      "views": 54,
+      "views": 60,
       "thumbnail": "https://i3.ytimg.com/vi/6aq1oz-cKhQ/hqdefault.jpg",
       "description_snippet": "What if you could reverse engineer any video editing style without spending hours setting up production tools?\n\nWe intake any video and output an AI-ready template (JSON blueprint)..."
     },
@@ -43,7 +76,7 @@
       "url": "https://www.youtube.com/watch?v=_tYzckEn6O8",
       "published": "2026-11-21 09:36 UTC",
       "date": "2026-11-21",
-      "views": 594,
+      "views": 602,
       "thumbnail": "https://i4.ytimg.com/vi/_tYzckEn6O8/hqdefault.jpg",
       "description_snippet": "\ud83d\udeb2 Riders get carried. \ud83d\ude97 Drivers get there. \u2708\ufe0f Pilots go the distance.\n\nIn 2027, there are three levels of working with AI in software engineering:\n\u2022 \ud83d\udeb2 Rider \u2014 copies answers from a..."
     },
@@ -65,7 +98,7 @@
       "url": "https://www.youtube.com/watch?v=u27o3jaoQnI",
       "published": "2026-11-17 23:32 UTC",
       "date": "2026-11-17",
-      "views": 122,
+      "views": 164,
       "thumbnail": "https://i2.ytimg.com/vi/u27o3jaoQnI/hqdefault.jpg",
       "description_snippet": "I built a live overlay app that acts as your personal real-time interview coach: it asks relevant interview questions, listens to your answers with speech-to-text, and uses a large..."
     },
@@ -87,7 +120,7 @@
       "url": "https://www.youtube.com/watch?v=fnKeTQYBHN8",
       "published": "2026-11-11 22:20 UTC",
       "date": "2026-11-11",
-      "views": 113,
+      "views": 132,
       "thumbnail": "https://i3.ytimg.com/vi/fnKeTQYBHN8/hqdefault.jpg",
       "description_snippet": "Claude just added new artifact types (Docs, Slides, Design, Data, and a Whiteboard / infinite canvas), but they did not show up on my account. In this video I go looking for the mi..."
     },
@@ -120,7 +153,7 @@
       "url": "https://www.youtube.com/shorts/s1nD2loqPso",
       "published": "2026-11-10 13:35 UTC",
       "date": "2026-11-10",
-      "views": 197,
+      "views": 198,
       "thumbnail": "https://i4.ytimg.com/vi/s1nD2loqPso/hqdefault.jpg",
       "description_snippet": "How can you make DeepSeek work as good as a frontier CLI?\n\n\ud83d\udc49 Join the community (click): https://www.skool.com/delivery-pilot-8938\n\nThe formula:\nKilo CLI + LSP + Indexing + JEV + D..."
     },
@@ -131,42 +164,9 @@
       "url": "https://www.youtube.com/watch?v=VOtlOfpXVU8",
       "published": "2026-11-09 18:31 UTC",
       "date": "2026-11-09",
-      "views": 135,
+      "views": 137,
       "thumbnail": "https://i3.ytimg.com/vi/VOtlOfpXVU8/hqdefault.jpg",
       "description_snippet": "AI is now building AI. So what is left for people to do? Rifat Erdem Sahin explains why we are moving from riders, to drivers, to pilots of AI bots, and what it takes to become a D..."
-    },
-    {
-      "id": "fJjxujMASkQ",
-      "title": "Elon Says Work Is Ending. The Data Says Otherwise.",
-      "type": "Long Video",
-      "url": "https://www.youtube.com/watch?v=fJjxujMASkQ",
-      "published": "2026-09-13 23:13 UTC",
-      "date": "2026-09-13",
-      "views": 349,
-      "thumbnail": "https://i3.ytimg.com/vi/fJjxujMASkQ/hqdefault.jpg",
-      "description_snippet": "\ud83d\ude80 Join our AI Architect & Builder Community: https://www.skool.com/delivery-pilot-8938\n\nElon Musk just made a headline-grabbing prediction: within five years, as AI and humanoid ro..."
-    },
-    {
-      "id": "k9CHPa7eLoc",
-      "title": "Get AI Certified & Upgrade Your Career Fast \ud83d\ude80",
-      "type": "Short",
-      "url": "https://www.youtube.com/shorts/k9CHPa7eLoc",
-      "published": "2026-09-12 11:54 UTC",
-      "date": "2026-09-12",
-      "views": 55,
-      "thumbnail": "https://i4.ytimg.com/vi/k9CHPa7eLoc/hqdefault.jpg",
-      "description_snippet": "Level up your career and stay ahead of the curve! \ud83d\ude80 Gain in-demand skills and earn your AI Certification with our step-by-step training.\n\n\ud83d\udc47 Join our Skool Community to get started:..."
-    },
-    {
-      "id": "SFtoQKA9ZUA",
-      "title": "How to Turn Unpredictable AI Outputs into Production-Ready Code | Certified AI Associate Module 1.1",
-      "type": "Long Video",
-      "url": "https://www.youtube.com/watch?v=SFtoQKA9ZUA",
-      "published": "2026-09-06 23:40 UTC",
-      "date": "2026-09-06",
-      "views": 226,
-      "thumbnail": "https://i4.ytimg.com/vi/SFtoQKA9ZUA/hqdefault.jpg",
-      "description_snippet": "\ud83d\udc49 Join the Delivery Pilot Community on Skool For the Full Course:\nhttps://www.skool.com/delivery-pilot-8938\n\nUnpredictable AI outputs, messy formatting, and hallucinated dates aren..."
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "source": "Public view counts (data/latest-videos.json, data/past-performance.json) and YouTube Studio's AI analysis of 21 Nov 2026. View counts on the page are read live from those files.",
-  "headline": "Two pillars work, and YouTube's own AI agrees: (1) practical, cost-saving dev tooling (average 167 views, with Shorts at 188–197), and (2) grounded long-form career and industry takes with a data angle (average 338, led by the junior-dev J-Curve video at 594). What doesn't work is mindset Shorts (average 36) and narrow commentary (average 43).",
+  "headline": "Two pillars work, and YouTube's own AI agrees: (1) practical, cost-saving dev tooling (average 171 views across Shorts at 188–198 and the new 'How Close Is Local AI to Claude?' long video, 164 views after 2 days), and (2) grounded long-form career and industry takes with a data angle (average 309, led by the junior-dev J-Curve video at 602). What doesn't work is mindset Shorts (average 36) and narrow commentary (average 37).",
   "works": [
     {
       "key": "tooling",
@@ -19,7 +19,8 @@
         "s1nD2loqPso",
         "rbWBJqBU1EY",
         "yFxHseG1_F0",
-        "fnKeTQYBHN8"
+        "fnKeTQYBHN8",
+        "MTEB_pzcwBI"
       ],
       "examples": [
         {
@@ -76,7 +77,8 @@
         "YZqcACObMws",
         "Frty5ICAdOo",
         "VOtlOfpXVU8",
-        "_tYzckEn6O8"
+        "_tYzckEn6O8",
+        "mJn4_SS80xc"
       ],
       "examples": [
         {

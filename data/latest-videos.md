@@ -1,9 +1,12 @@
 # Latest Released Videos: @RifatErdemSahin
 
-Auto-generated on: 2026-11-30 08:13:20 UTC
+Auto-generated on: 2026-12-07 08:11:49 UTC
 
 | Date | Type | Title | Link |
 | :--- | :---: | :--- | :--- |
+| `2026-12-05` | **📹 Long Video** | How Close Is Local AI to Claude? (And My Hybrid Plan) | [Watch on YouTube](https://www.youtube.com/watch?v=MTEB_pzcwBI) |
+| `2026-12-03` | **📹 Long Video** | Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules | [Watch on YouTube](https://www.youtube.com/watch?v=RJZX44-IFBs) |
+| `2026-12-01` | **📹 Long Video** | The Remix Engine: What Ben Affleck Got Right About AI | [Watch on YouTube](https://www.youtube.com/watch?v=ClPn5a1IfP8) |
 | `2026-11-28` | **📹 Long Video** | The 4 New Rules of the AI Economy | [Watch on YouTube](https://www.youtube.com/watch?v=mJn4_SS80xc) |
 | `2026-11-23` | **🎬 Short** | Reverse Engineer Any Video Into an AI-Ready Template | Delivery Pilot #Shorts | [Watch on YouTube](https://www.youtube.com/shorts/6aq1oz-cKhQ) |
 | `2026-11-21` | **🎬 Short** | Rider, Driver or Pilot? How Junior Devs Ship 10× Faster | [Watch on YouTube](https://www.youtube.com/shorts/6alMTPb2Xtk) |
@@ -16,13 +19,34 @@ Auto-generated on: 2026-11-30 08:13:20 UTC
 | `2026-11-10` | **🎬 Short** | AI Has No Values. You Do. (You're the Pilot) | [Watch on YouTube](https://www.youtube.com/shorts/wJxEb3wR9Ps) |
 | `2026-11-10` | **🎬 Short** | Make DeepSeek work like a frontier model in Kilo CLI | [Watch on YouTube](https://www.youtube.com/shorts/s1nD2loqPso) |
 | `2026-11-09` | **📹 Long Video** | Become a Delivery Pilot: Why AI Is Building AI (and What to Do About It) | [Watch on YouTube](https://www.youtube.com/watch?v=VOtlOfpXVU8) |
-| `2026-09-13` | **📹 Long Video** | Elon Says Work Is Ending. The Data Says Otherwise. | [Watch on YouTube](https://www.youtube.com/watch?v=fJjxujMASkQ) |
-| `2026-09-12` | **🎬 Short** | Get AI Certified & Upgrade Your Career Fast 🚀 | [Watch on YouTube](https://www.youtube.com/shorts/k9CHPa7eLoc) |
-| `2026-09-06` | **📹 Long Video** | How to Turn Unpredictable AI Outputs into Production-Ready Code | Certified AI Associate Module 1.1 | [Watch on YouTube](https://www.youtube.com/watch?v=SFtoQKA9ZUA) |
 
 ---
 
 ## Video Details & Thumbnails
+
+### How Close Is Local AI to Claude? (And My Hybrid Plan)
+- **Format:** 📹 Long Video
+- **Released:** 2026-12-05 19:00 UTC
+- **URL:** [https://www.youtube.com/watch?v=MTEB_pzcwBI](https://www.youtube.com/watch?v=MTEB_pzcwBI)
+- **Description:** A used graphics card now codes like Claude did 18 months ago, but a $22,299 Mac still scores below Claude's cheapest model. So how close is local AI, really? Not one number: three ...
+
+[![Thumbnail](https://i2.ytimg.com/vi/MTEB_pzcwBI/hqdefault.jpg)](https://www.youtube.com/watch?v=MTEB_pzcwBI)
+
+### Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules
+- **Format:** 📹 Long Video
+- **Released:** 2026-12-03 19:00 UTC
+- **URL:** [https://www.youtube.com/watch?v=RJZX44-IFBs](https://www.youtube.com/watch?v=RJZX44-IFBs)
+- **Description:** Tony Robbins warned that by 2027, artificial intelligence and fleet-learned robotics will fracture traditional career ladders—and the biggest shock isn't just lost paychecks, it's ...
+
+[![Thumbnail](https://i3.ytimg.com/vi/RJZX44-IFBs/hqdefault.jpg)](https://www.youtube.com/watch?v=RJZX44-IFBs)
+
+### The Remix Engine: What Ben Affleck Got Right About AI
+- **Format:** 📹 Long Video
+- **Released:** 2026-12-01 19:00 UTC
+- **URL:** [https://www.youtube.com/watch?v=ClPn5a1IfP8](https://www.youtube.com/watch?v=ClPn5a1IfP8)
+- **Description:** In November 2024, Ben Affleck explained AI better than most experts: a library of vectors of meaning, plus transformers that interpret context. Thirteen months later, Disney licens...
+
+[![Thumbnail](https://i4.ytimg.com/vi/ClPn5a1IfP8/hqdefault.jpg)](https://www.youtube.com/watch?v=ClPn5a1IfP8)
 
 ### The 4 New Rules of the AI Economy
 - **Format:** 📹 Long Video
@@ -138,34 +162,3 @@ Kilo CLI + LSP + Indexing + JEV + D...
 - **Description:** AI is now building AI. So what is left for people to do? Rifat Erdem Sahin explains why we are moving from riders, to drivers, to pilots of AI bots, and what it takes to become a D...
 
 [![Thumbnail](https://i3.ytimg.com/vi/VOtlOfpXVU8/hqdefault.jpg)](https://www.youtube.com/watch?v=VOtlOfpXVU8)
-
-### Elon Says Work Is Ending. The Data Says Otherwise.
-- **Format:** 📹 Long Video
-- **Released:** 2026-09-13 23:13 UTC
-- **URL:** [https://www.youtube.com/watch?v=fJjxujMASkQ](https://www.youtube.com/watch?v=fJjxujMASkQ)
-- **Description:** 🚀 Join our AI Architect & Builder Community: https://www.skool.com/delivery-pilot-8938
-
-Elon Musk just made a headline-grabbing prediction: within five years, as AI and humanoid ro...
-
-[![Thumbnail](https://i3.ytimg.com/vi/fJjxujMASkQ/hqdefault.jpg)](https://www.youtube.com/watch?v=fJjxujMASkQ)
-
-### Get AI Certified & Upgrade Your Career Fast 🚀
-- **Format:** 🎬 Short
-- **Released:** 2026-09-12 11:54 UTC
-- **URL:** [https://www.youtube.com/shorts/k9CHPa7eLoc](https://www.youtube.com/shorts/k9CHPa7eLoc)
-- **Description:** Level up your career and stay ahead of the curve! 🚀 Gain in-demand skills and earn your AI Certification with our step-by-step training.
-
-👇 Join our Skool Community to get started:...
-
-[![Thumbnail](https://i4.ytimg.com/vi/k9CHPa7eLoc/hqdefault.jpg)](https://www.youtube.com/shorts/k9CHPa7eLoc)
-
-### How to Turn Unpredictable AI Outputs into Production-Ready Code | Certified AI Associate Module 1.1
-- **Format:** 📹 Long Video
-- **Released:** 2026-09-06 23:40 UTC
-- **URL:** [https://www.youtube.com/watch?v=SFtoQKA9ZUA](https://www.youtube.com/watch?v=SFtoQKA9ZUA)
-- **Description:** 👉 Join the Delivery Pilot Community on Skool For the Full Course:
-https://www.skool.com/delivery-pilot-8938
-
-Unpredictable AI outputs, messy formatting, and hallucinated dates aren...
-
-[![Thumbnail](https://i4.ytimg.com/vi/SFtoQKA9ZUA/hqdefault.jpg)](https://www.youtube.com/watch?v=SFtoQKA9ZUA)

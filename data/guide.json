@@ -310,8 +310,8 @@
       "change": "favorites: star button on every page and a Favorites menu in the top nav, saved to Azure"
     },
     "expectations.html": {
-      "at": "2026-11-21T21:31:49+00:00",
-      "change": "chat: add a quarterly report to reports menu"
+      "at": "2026-11-21T21:41:21+00:00",
+      "change": "feat: chat runs in a Fly.io Sprite, voice input, emoji progress, state survives refresh"
     },
     "formats.html": {
       "at": "2026-11-22T07:45:14+00:00",
@@ -374,8 +374,8 @@
       "change": "favorites: star button on every page and a Favorites menu in the top nav, saved to Azure"
     },
     "requirements.html": {
-      "at": "2026-11-21T21:31:49+00:00",
-      "change": "chat: add a quarterly report to reports menu"
+      "at": "2026-11-21T21:41:21+00:00",
+      "change": "feat: chat runs in a Fly.io Sprite, voice input, emoji progress, state survives refresh"
     },
     "research.html": {
       "at": "2026-11-22T07:45:14+00:00",
