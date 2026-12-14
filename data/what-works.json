@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "source": "Public view counts (data/latest-videos.json, data/past-performance.json) and YouTube Studio's AI analysis of 21 Nov 2026. View counts on the page are read live from those files.",
-  "headline": "Two pillars work, and YouTube's own AI agrees: (1) practical, cost-saving dev tooling (average 171 views across Shorts at 188–198 and the new 'How Close Is Local AI to Claude?' long video, 164 views after 2 days), and (2) grounded long-form career and industry takes with a data angle (average 309, led by the junior-dev J-Curve video at 602). What doesn't work is mindset Shorts (average 36) and narrow commentary (average 37).",
+  "headline": "Two pillars work, and YouTube's own AI agrees: (1) practical, cost-saving dev tooling (average 219 views; the 'How Close Is Local AI to Claude?' long video reached 400 in 9 days and the two cheap-model Shorts sit at 188–198), and (2) grounded long-form career and industry takes with a data angle (average 309, led by the junior-dev J-Curve video at 602, flat for two weeks). What doesn't work is mindset Shorts (average 36) and narrow commentary (average 32 across the 6 videos with known views: the Tony Robbins video 32 and the Ben Affleck video 11 joined it). One exception to watch: the Jimmy Carr JRE video has 219 views after 7 days. The two Claude Duet uploads from 13 Dec are 1 day old and not yet classed.",
   "works": [
     {
       "key": "tooling",
@@ -192,7 +192,9 @@
         "27jXA2V2Zio",
         "3VgRz5GeYDA",
         "WK66w51UMrs",
-        "8ud3AaGKtP0"
+        "8ud3AaGKtP0",
+        "RJZX44-IFBs",
+        "ClPn5a1IfP8"
       ],
       "rewrites": [
         {
@@ -221,6 +223,10 @@
     {
       "id": "KVKJRdkH-B8",
       "note": "An explainer that worked (144) next to one on the same topic that didn't ('AI Doesn't Read Words', 24 views, now classed under narrow/general). Clear packaging beat a vague hook."
+    },
+    {
+      "id": "gKR2rT5F-oM",
+      "note": "Commentary that did work: 219 views after 7 days (31 a day), against 32 for the Tony Robbins video on the same shape ('survival rules' from one person's talk). The difference may be the borrowed hook (a named, popular podcast episode, JRE #2571) rather than the format. One data point, so don't copy it blindly; re-check at 14 days."
     }
   ]
 }

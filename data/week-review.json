@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "reviews": {
     "1": {
       "status": "off",
@@ -106,18 +106,18 @@
     },
     "3": {
       "status": "off",
-      "statusLabel": "Off plan so far",
-      "summary": "Week 3 (2–8 Dec) ends tomorrow. None of the 3 planned items has a matching upload: 'RAG is NOT Dead' (Wed 2 Dec), 'Double RAG Accuracy in 60s' (Sat 5 Dec) and the Skool live (Sun 6 Dec, can't be checked from public data). Two unplanned long videos shipped instead: the Tony Robbins careers video (Thu 3 Dec, 25 views after 4 days) and 'How Close Is Local AI to Claude? (And My Hybrid Plan)' (Sat 5 Dec, 164 views after 2 days, 82 a day), the best debut of the comeback.",
+      "statusLabel": "Off plan (final)",
+      "summary": "Week 3 (2–8 Dec) is over: none of the 3 planned items shipped (RAG is NOT Dead, Double RAG Accuracy in 60s, the RAG Skool live, which can't be checked from public data). Three unplanned long videos shipped instead: the Tony Robbins careers video (3 Dec, 32 views after 11 days), 'How Close Is Local AI to Claude?' (5 Dec, 400 views after 9 days, 44 a day) and the Jimmy Carr JRE video (7 Dec, 219 views after 7 days, 31 a day). It was the best week of the comeback by views, and none of it came from the plan.",
       "checks": [
         {
           "result": "good",
           "title": "The best debut yet is a practical, cost-saving video",
-          "detail": "'How Close Is Local AI to Claude?' has 164 views after 2 days (82 a day). 'Become a Delivery Pilot' has 137 after 28 days. It fits Pillar 1 (cost-saving dev tooling) as a long video, not just a Short."
+          "detail": "'How Close Is Local AI to Claude?' went from 164 to 400 views in a week (+236). It has 44 views a day over 9 days. 'Become a Delivery Pilot' has 138 after 28+ days."
         },
         {
           "result": "good",
           "title": "One upload per day held",
-          "detail": "Uploads on 1, 3 and 5 Dec were on separate days."
+          "detail": "Uploads on 1, 3, 5 and 7 Dec were on separate days."
         },
         {
           "result": "bad",
@@ -126,13 +126,57 @@
         },
         {
           "result": "warn",
-          "title": "The Tony Robbins video is slow",
-          "detail": "25 views after 4 days (6 a day). It is career commentary built on one person's predictions, not a data-led take like the J-Curve video. Too early to class; re-check on 10 Dec."
+          "title": "Jimmy Carr video: a surprise at 7 days",
+          "detail": "219 views after 7 days (31 a day), versus 32 for the Tony Robbins video on a similar 'survival rules' shape. The borrowed JRE episode hook may explain it. One data point; re-check at 14 days."
+        },
+        {
+          "result": "warn",
+          "title": "The Tony Robbins video stalled",
+          "detail": "32 views after 11 days (2.9 a day, +7 in a week). Its 10 Dec check missed the 50-view line, so it is now classed as narrow commentary."
         },
         {
           "result": "warn",
           "title": "Unplanned work again",
-          "detail": "2 of the 2 uploads in this sprint week were not in the plan (and 2 more in Week 2). The WIP limit of 3 holds only if unplanned uploads replace planned ones."
+          "detail": "3 of the 3 uploads in this sprint week were not in the plan, so WIP limit of 3 held only by count, not by plan."
+        }
+      ],
+      "next": [
+        {
+          "when": "Mon 14 – Tue 15 Dec",
+          "title": "Re-slot the RAG build or drop it",
+          "detail": "It has missed Week 3 and Week 4's Wednesday. Decide in the plan and swap one item out to stay at 3."
+        },
+        {
+          "when": "This week",
+          "title": "Pull Shorts from the Local AI video",
+          "detail": "400 views and still growing. Cut 2–3 Shorts in the 'Don't pay $X…' shape, one per day, each pointing to the long video."
+        }
+      ]
+    },
+    "4": {
+      "status": "off",
+      "statusLabel": "Off plan so far",
+      "summary": "Week 4 (9–15 Dec) ends tomorrow. Neither the Wednesday long video ('Deploying Agents on Cloud VPS & Docker') nor Friday's Short ('My $10/Month Production AI Stack') has a matching upload, and the Coursera module can't be checked from public data. The only uploads this week were two unplanned Claude Duet videos on 13 Dec: a 3-minute explainer (25 views after 1 day) and a Short (19 views after 1 day).",
+      "checks": [
+        {
+          "result": "bad",
+          "title": "None of the planned items shipped",
+          "detail": "No Wednesday long video and no Friday Short have shipped. That is 0 of 4 planned videos and Shorts across Weeks 3 and 4."
+        },
+        {
+          "result": "warn",
+          "title": "Two uploads on 13 Dec",
+          "detail": "The Claude Duet long video (15:32 UTC) and its Short (16:42 UTC) went out about 70 minutes apart, so they split the push YouTube gives each upload. Space them at least a day apart."
+        },
+        {
+          "result": "warn",
+          "title": "Nothing published 8–12 Dec",
+          "detail": "The channel was quiet for 5 days after the Jimmy Carr upload on 7 Dec, during the week the Local AI video was growing fastest."
+        },
+        {
+          "result": "unknown",
+          "title": "Claude Duet videos are too new to judge",
+          "detail": "25 and 19 views after 1 day. Judge them at 7 days (20 Dec) against the Jimmy Carr video (219) and the Local AI video (400 after 9 days)."
         },
         {
           "result": "unknown",
@@ -142,28 +186,23 @@
       ],
       "next": [
         {
-          "when": "Mon 7 – Tue 8 Dec",
-          "title": "Make Week 3's RAG build a practical, cost-saving build or move it",
-          "detail": "If it can't ship by Tuesday, re-slot it into Week 4 and swap one item out to stay at 3."
+          "when": "Mon 14 – Tue 15 Dec",
+          "title": "Ship one planned item, or log why not",
+          "detail": "If 'My $10/Month Production AI Stack' can ship as a Short or long video, it matches the proven cost-saving shape. Otherwise swap it out in videos.json."
         },
         {
           "when": "This week",
-          "title": "Pull Shorts from the Local AI video",
-          "detail": "It is the fastest debut of the comeback. Cut 2–3 Shorts in the 'Don't pay $X…' shape, one per day, each pointing to the long video."
+          "title": "Cut Local AI Shorts, one per day",
+          "detail": "Each Short should point to the 400-view long video. Don't post on the same day as a long video."
         },
         {
-          "when": "Wed 9 Dec",
-          "title": "Make the Week 4 long video the full cheap-model stack",
-          "detail": "'Deploying Agents on Cloud VPS & Docker' is fine, but 'My $10/Month Production AI Stack' is the proven shape. Consider swapping, and publish nothing else that day."
-        },
-        {
-          "when": "Thu 10 Dec",
-          "title": "Judge the Tony Robbins video at 7 days",
-          "detail": "If it is still under about 50 views, treat it as narrow commentary and don't make more like it."
+          "when": "Sun 20 Dec",
+          "title": "Judge the Claude Duet videos at 7 days",
+          "detail": "If the long video is under about 50 views, treat news explainers as weaker than the cost-saving builds."
         },
         {
           "when": "Rule",
-          "title": "Unplanned videos replace planned ones, they don't add to them",
+          "title": "Unplanned videos replace planned ones",
           "detail": "The limit is 3 per week. Log what ships in videos.json so the review can match it to the plan."
         }
       ]

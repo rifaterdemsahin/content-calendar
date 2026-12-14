@@ -1,9 +1,12 @@
 # Latest Released Videos: @RifatErdemSahin
 
-Auto-generated on: 2026-12-07 08:11:49 UTC
+Auto-generated on: 2026-12-14 08:12:20 UTC
 
 | Date | Type | Title | Link |
 | :--- | :---: | :--- | :--- |
+| `2026-12-13` | **🎬 Short** | Normal Claude waits. Claude Duet messages you first 📲 #shorts | [Watch on YouTube](https://www.youtube.com/shorts/-s1xcN9CWQ4) |
+| `2026-12-13` | **📹 Long Video** | Claude Duet Explained in 3 Minutes — The Bar Just Moved Again | [Watch on YouTube](https://www.youtube.com/watch?v=BWLZbg5IXcU) |
+| `2026-12-07` | **📹 Long Video** | Jimmy Carr on AI: 4 Survival Rules for 2027 (JRE #2571) | [Watch on YouTube](https://www.youtube.com/watch?v=gKR2rT5F-oM) |
 | `2026-12-05` | **📹 Long Video** | How Close Is Local AI to Claude? (And My Hybrid Plan) | [Watch on YouTube](https://www.youtube.com/watch?v=MTEB_pzcwBI) |
 | `2026-12-03` | **📹 Long Video** | Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules | [Watch on YouTube](https://www.youtube.com/watch?v=RJZX44-IFBs) |
 | `2026-12-01` | **📹 Long Video** | The Remix Engine: What Ben Affleck Got Right About AI | [Watch on YouTube](https://www.youtube.com/watch?v=ClPn5a1IfP8) |
@@ -16,13 +19,34 @@ Auto-generated on: 2026-12-07 08:11:49 UTC
 | `2026-11-15` | **🎬 Short** | AI Doesn't Read Words. It Does This Instead 🤯 #Shorts | [Watch on YouTube](https://www.youtube.com/shorts/8ud3AaGKtP0) |
 | `2026-11-11` | **📹 Long Video** | Claude Whiteboards Missing? Why You Can't See the New Artifact Types (and the Fix) | [Watch on YouTube](https://www.youtube.com/watch?v=fnKeTQYBHN8) |
 | `2026-11-11` | **🎬 Short** | Don't Pay $200: Give Your Cheap AI Model Glasses (LSP in Kilo Code) | [Watch on YouTube](https://www.youtube.com/shorts/rbWBJqBU1EY) |
-| `2026-11-10` | **🎬 Short** | AI Has No Values. You Do. (You're the Pilot) | [Watch on YouTube](https://www.youtube.com/shorts/wJxEb3wR9Ps) |
-| `2026-11-10` | **🎬 Short** | Make DeepSeek work like a frontier model in Kilo CLI | [Watch on YouTube](https://www.youtube.com/shorts/s1nD2loqPso) |
-| `2026-11-09` | **📹 Long Video** | Become a Delivery Pilot: Why AI Is Building AI (and What to Do About It) | [Watch on YouTube](https://www.youtube.com/watch?v=VOtlOfpXVU8) |
 
 ---
 
 ## Video Details & Thumbnails
+
+### Normal Claude waits. Claude Duet messages you first 📲 #shorts
+- **Format:** 🎬 Short
+- **Released:** 2026-12-13 16:42 UTC
+- **URL:** [https://www.youtube.com/shorts/-s1xcN9CWQ4](https://www.youtube.com/shorts/-s1xcN9CWQ4)
+- **Description:** Normal Claude waits for a question. Claude Duet messages you first: a morning brief, email, calendar and Slack, its own cloud computer, and it asks before anything sensitive. Full ...
+
+[![Thumbnail](https://i2.ytimg.com/vi/-s1xcN9CWQ4/hqdefault.jpg)](https://www.youtube.com/shorts/-s1xcN9CWQ4)
+
+### Claude Duet Explained in 3 Minutes — The Bar Just Moved Again
+- **Format:** 📹 Long Video
+- **Released:** 2026-12-13 15:32 UTC
+- **URL:** [https://www.youtube.com/watch?v=BWLZbg5IXcU](https://www.youtube.com/watch?v=BWLZbg5IXcU)
+- **Description:** Anthropic released Claude Duet — an AI assistant that doesn't wait for your prompt. It messages you first, runs in its own cloud computer, connects to your email, calendar, Slack, ...
+
+[![Thumbnail](https://i3.ytimg.com/vi/BWLZbg5IXcU/hqdefault.jpg)](https://www.youtube.com/watch?v=BWLZbg5IXcU)
+
+### Jimmy Carr on AI: 4 Survival Rules for 2027 (JRE #2571)
+- **Format:** 📹 Long Video
+- **Released:** 2026-12-07 17:00 UTC
+- **URL:** [https://www.youtube.com/watch?v=gKR2rT5F-oM](https://www.youtube.com/watch?v=gKR2rT5F-oM)
+- **Description:** Joe Rogan was talking over Jimmy Carr on JRE #2571—so I isolated Jimmy's sharpest insights on AI, attention, addiction, and play, and distilled them into 4 survival rules for build...
+
+[![Thumbnail](https://i4.ytimg.com/vi/gKR2rT5F-oM/hqdefault.jpg)](https://www.youtube.com/watch?v=gKR2rT5F-oM)
 
 ### How Close Is Local AI to Claude? (And My Hybrid Plan)
 - **Format:** 📹 Long Video
@@ -131,34 +155,3 @@ In 2027, there are three levels of working with AI in software engineering:
 Cheap models guess. Turn on the LSP (Language Server Protocol) in Kilo Code and the red squiggles go straight to the agent: wro...
 
 [![Thumbnail](https://i3.ytimg.com/vi/rbWBJqBU1EY/hqdefault.jpg)](https://www.youtube.com/shorts/rbWBJqBU1EY)
-
-### AI Has No Values. You Do. (You're the Pilot)
-- **Format:** 🎬 Short
-- **Released:** 2026-11-10 19:58 UTC
-- **URL:** [https://www.youtube.com/shorts/wJxEb3wR9Ps](https://www.youtube.com/shorts/wJxEb3wR9Ps)
-- **Description:** A horse had no values. Neither does AI.
-
-Someone says technology is never neutral. We rode horses and drove cars, and now we pilot bots, robots and AI. Arguing about whether the ma...
-
-[![Thumbnail](https://i4.ytimg.com/vi/wJxEb3wR9Ps/hqdefault.jpg)](https://www.youtube.com/shorts/wJxEb3wR9Ps)
-
-### Make DeepSeek work like a frontier model in Kilo CLI
-- **Format:** 🎬 Short
-- **Released:** 2026-11-10 13:35 UTC
-- **URL:** [https://www.youtube.com/shorts/s1nD2loqPso](https://www.youtube.com/shorts/s1nD2loqPso)
-- **Description:** How can you make DeepSeek work as good as a frontier CLI?
-
-👉 Join the community (click): https://www.skool.com/delivery-pilot-8938
-
-The formula:
-Kilo CLI + LSP + Indexing + JEV + D...
-
-[![Thumbnail](https://i4.ytimg.com/vi/s1nD2loqPso/hqdefault.jpg)](https://www.youtube.com/shorts/s1nD2loqPso)
-
-### Become a Delivery Pilot: Why AI Is Building AI (and What to Do About It)
-- **Format:** 📹 Long Video
-- **Released:** 2026-11-09 18:31 UTC
-- **URL:** [https://www.youtube.com/watch?v=VOtlOfpXVU8](https://www.youtube.com/watch?v=VOtlOfpXVU8)
-- **Description:** AI is now building AI. So what is left for people to do? Rifat Erdem Sahin explains why we are moving from riders, to drivers, to pilots of AI bots, and what it takes to become a D...
-
-[![Thumbnail](https://i3.ytimg.com/vi/VOtlOfpXVU8/hqdefault.jpg)](https://www.youtube.com/watch?v=VOtlOfpXVU8)

@@ -1,89 +1,84 @@
 {
-  "updated": "2026-12-07",
-  "source": "scripts/fetch_latest_videos.py (RSS views) + scripts/analyze_past_performance.py, run 2026-12-07 (compared with the 2026-11-30 snapshot). The RSS fetch worked. The Studio per-video and channel-page fetches were blocked again (HTTP 403 from the proxy), so older catalogue totals and the subscriber count (725) are carried over, not freshly measured.",
-  "headline": "The newest long video is the best debut of the comeback: 'How Close Is Local AI to Claude?' has 164 views after 2 days (82 a day), a practical, cost-saving topic. The J-Curve video has flattened at 602 (up 8 in a week), and 'The 4 New Rules of the AI Economy' reached 120 after 9 days. The two other new uploads, the Ben Affleck explainer (10) and the Tony Robbins video (25), are weak. Nothing from the sprint plan has shipped for 2 weeks.",
+  "updated": "2026-12-14",
+  "source": "scripts/fetch_latest_videos.py (RSS views) + scripts/analyze_past_performance.py, run 2026-12-14 (compared with the 2026-12-07 snapshot). The RSS fetch worked for the latest 15 videos. The channel-page and Studio fetches were blocked again (HTTP 403 from the proxy), so the catalogue scrape returned 0 views for older Shorts; past-performance.json was kept from last week and older catalogue totals are carried over, not freshly measured. The subscriber count (725) is hardcoded and not re-measured.",
+  "headline": "'How Close Is Local AI to Claude?' keeps climbing: 400 views after 9 days (164 a week ago, 44 a day). The Jimmy Carr JRE video has 219 after 7 days (31 a day), a surprise next to the Tony Robbins video (32). The J-Curve video is flat at 602 for the second week. Nothing from the sprint plan has shipped for 4 weeks, and the only new uploads (two Claude Duet videos, 13 Dec) went out the same day.",
   "findings": [
     {
       "tag": "Winner",
-      "title": "'How Close Is Local AI to Claude?' is the best debut of the comeback",
-      "detail": "164 views after 2 days (82 a day). 'Become a Delivery Pilot' has 137 after 28 days, and 'The 4 New Rules of the AI Economy' has 120 after 9. It is practical and cost-focused (a used GPU vs a $22,299 Mac vs Claude), the Pillar 1 shape as a long video."
+      "title": "'How Close Is Local AI to Claude?' is still growing",
+      "detail": "400 views after 9 days, up from 164 a week ago (+236, 44 a day). That is 2.9× 'Become a Delivery Pilot' (138 lifetime). It is a practical, cost-focused topic, the Pillar 1 shape as a long video."
     },
     {
       "tag": "Winner",
       "title": "Cheap-model tool Shorts are still your best Short format",
-      "detail": "'Make DeepSeek work like a frontier model in Kilo CLI' (198) and 'Don't Pay $200' (188) average 193. The other 4 Shorts in the latest 15 average 32.75 (60, 24, 24, 23), so the pair is about 5.9× higher."
+      "detail": "'Make DeepSeek work like a frontier model in Kilo CLI' (198) and 'Don't Pay $200' (188) average 193. The other Shorts (60, 24, 24) average 36, so the pair is about 5.4× higher. These two views are carried over from last week's data, not freshly scraped."
     },
     {
       "tag": "Pattern",
-      "title": "The J-Curve video has flattened",
-      "detail": "602 views after 16 days: +8 since 30 Nov (594). It is still your top upload of the comeback (next: 'Interview Overlay' at 164), but fresh traffic has dried up. The packaging fixes in its video review were not applied (title unchanged)."
+      "title": "Jimmy Carr JRE video: 219 after 7 days",
+      "detail": "31 views a day, second-best new upload after Local AI. The Tony Robbins video on a similar shape has 32 after 11 days. One data point, and the named podcast episode may be doing the work, so re-check at 14 days before copying it."
     },
     {
       "tag": "Pattern",
-      "title": "Interview Overlay is the steadiest grower",
-      "detail": "'This AI Overlay Coaches You Through Job Interviews' went from 122 to 164 views (+42 in a week, about 6 a day). 'Claude Whiteboards Missing?' went from 113 to 132 (+19)."
+      "title": "The J-Curve video is flat",
+      "detail": "602 views, unchanged since 7 Dec (it was +8 the week before). The packaging fixes in its video review are still not applied (title unchanged)."
     },
     {
       "tag": "Pattern",
-      "title": "'The 4 New Rules of the AI Economy' is a modest career take",
-      "detail": "120 views after 9 days (13 a day), up from 26 on 30 Nov. That is 88% of 'Become a Delivery Pilot' lifetime views (137), but far below the J-Curve video (602). A career topic alone isn't enough: the data-led, contrarian hook is what the J-Curve video had."
+      "title": "Interview Overlay keeps growing slowly",
+      "detail": "164 to 191 views in a week (+27, about 4 a day). 'Claude Whiteboards Missing?' went from 132 to 139 (+7). 'The 4 New Rules of the AI Economy' went from 120 to 123."
     },
     {
       "tag": "Weak",
       "title": "General commentary is still at the bottom",
-      "detail": "'The Remix Engine: What Ben Affleck Got Right About AI' has 10 views after 6 days, and 'Why 2027 Will Break Traditional Careers: Tony Robbins' 4 Survival Rules' has 25 after 4. Mindset Shorts are at 23–24 ('AI Has No Values', 'Rider, Driver or Pilot?', 'AI Doesn't Read Words')."
+      "detail": "The Tony Robbins video has 32 views after 11 days and the Ben Affleck explainer 11 after 13. Both are now classed as narrow or general commentary. The Claude Duet uploads from 13 Dec are 25 and 19 after 1 day and too new to class."
     },
     {
       "tag": "Pattern",
-      "title": "No same-day double uploads since 21 Nov",
-      "detail": "The last 5 uploads (23 Nov, 28 Nov, 1 Dec, 3 Dec, 5 Dec) were all on separate days. But none match a planned item: 0 of 6 planned videos and Shorts across Weeks 2 and 3 shipped."
+      "title": "Same-day double upload is back",
+      "detail": "The Claude Duet long video and its Short went out on 13 Dec, about 70 minutes apart. Before that, uploads on 23 Nov, 28 Nov, 1, 3, 5 and 7 Dec were all on separate days. None of the uploads since 23 Nov matches a planned item: 0 of 6 planned videos and Shorts in Weeks 2 to 4 shipped."
     },
     {
       "tag": "Data gap",
       "title": "We only see view counts",
-      "detail": "The subscriber count (725) is hardcoded in analyze_past_performance.py and has not been re-measured, so don't read it as fresh. The Studio and channel-page fetches were blocked (HTTP 403), so catalogue totals only update for the newest 15 from RSS. YOUTUBE_API_KEY is not set, so there is no CTR, retention or subscribers-per-video."
+      "detail": "The subscriber count (725) is hardcoded in analyze_past_performance.py and has not been re-measured, so don't read it as fresh. The Studio and channel-page fetches were blocked (HTTP 403), so catalogue totals only update for the newest 15 from RSS. There is no CTR, retention or subscribers-per-video."
     }
   ],
   "actions": [
     {
       "when": "Today",
       "title": "Cut Shorts from the Local AI video",
-      "detail": "It is your best debut (164 in 2 days). Publish 2–3 Shorts in the 'Don't pay $X…' shape on separate days, each pointing to the long video. Repurpose what is working before making something new."
+      "detail": "It is your best debut (400 views and growing). Publish 2–3 Shorts in the 'Don't pay $X…' shape on separate days, each pointing to the long video."
     },
     {
       "when": "Today",
       "title": "Apply the J-Curve packaging fixes",
-      "detail": "602 views and flat. The title and description are unchanged. Retitle, pin the 90-day plan and add chapters; the copy-paste text is in its video review below."
+      "detail": "602 views and flat for two weeks. Retitle, pin the 90-day plan and add chapters; the copy-paste text is in its video review below."
     },
     {
-      "when": "Wed 9 Dec",
-      "title": "Make the long video the full cheap-model stack",
-      "detail": "Consider swapping Week 4's 'Deploying Agents on Cloud VPS & Docker' for 'My $10/Month Production AI Stack' (or the full build from YouTube's idea #1). The Local AI video shows the audience wants cost-saving content. Publish nothing else that day."
+      "when": "Tue 15 Dec",
+      "title": "Ship or swap Week 4's planned items",
+      "detail": "Neither 'Deploying Agents on Cloud VPS & Docker' nor 'My $10/Month Production AI Stack' has shipped. Consider making the $10/month stack the next long video (the cost-saving shape the Local AI video proved), and swap the other out to stay at 3."
     },
     {
-      "when": "Tue 8 Dec",
-      "title": "Ship the RAG build as a practical build, or re-slot it",
-      "detail": "Week 3 ends tomorrow with no planned item shipped. Re-slot into Week 4 and swap one item out to stay at 3."
-    },
-    {
-      "when": "Thu 10 Dec",
-      "title": "Judge the Tony Robbins and Ben Affleck videos",
-      "detail": "Both are narrow or general commentary. If they are still under about 50 views at 7 days, class them as 'doesn't work' and stop this shape."
+      "when": "Sun 20 Dec",
+      "title": "Judge the Claude Duet and Jimmy Carr videos",
+      "detail": "Check the Duet long video and Short at 7 days, and Jimmy Carr at 14 days (21 Dec). If news explainers stay under about 50 views, stop making them."
     },
     {
       "when": "Ongoing",
       "title": "One upload per day, maximum",
-      "detail": "Space Shorts at least 24h apart and keep long-form on Wednesday so each upload gets its own push."
+      "detail": "The two Claude Duet uploads on 13 Dec split the push. Space uploads at least 24h apart."
     },
     {
       "when": "Ongoing",
       "title": "Put Delivery Pilot inside the data-led and tool videos",
-      "detail": "Stop making standalone mindset Shorts and general commentary. The same idea earned 602 views as a data-led long video."
+      "detail": "Stop making standalone mindset Shorts and general commentary."
     },
     {
       "when": "Fix",
-      "title": "Measure what matters",
-      "detail": "Make the analysis script read the live subscriber count and keep a dated snapshot each run, including mid-week views for judge dates. Export CTR and retention from YouTube Studio into data/studio/."
+      "title": "Fix the scraper so older Shorts don't read 0",
+      "detail": "The catalogue scrape is blocked in this environment and zeroes older Shorts' views. Make analyze_past_performance.py keep the previous value when the fetch fails, and read the live subscriber count."
     }
   ],
   "youtubeAi": {
@@ -97,7 +92,7 @@
           "Don't Pay $200: Give Your Cheap AI Model Glasses (LSP in Kilo Code)",
           "How I Run AI Agents for $0 (Custom IDE Token Optimization)"
         ],
-        "ourData": "Agrees: the two Kilo Code Shorts (185, 195) are the best uploads of the comeback."
+        "ourData": "Agrees: the two Kilo Code Shorts (188, 198) and the Local AI long video (400) are the best uploads of the comeback after the J-Curve video."
       },
       {
         "title": "Grounded industry & career perspectives",
@@ -106,7 +101,7 @@
           "Elon Says Work Is Ending. The Data Says Otherwise.",
           "Become a Delivery Pilot: Why AI Is Building AI (and What to Do About It)"
         ],
-        "ourData": "Agrees for long-form with a data angle (J-Curve 602), less so for broader takes ('4 New Rules' 120, Tony Robbins 25). It does not carry over to mindset Shorts (23–24 views)."
+        "ourData": "Agrees for long-form with a data angle (J-Curve 602), less so for broader takes ('4 New Rules' 123, Tony Robbins 32). It does not carry over to mindset Shorts (23–24 views)."
       }
     ],
     "ideas": [
@@ -114,13 +109,13 @@
         "title": "Building a full-stack production feature using only cheap local AI models",
         "rating": "Very likely",
         "status": "Partly: 'How Close Is Local AI to Claude?' (MTEB_pzcwBI, 5 Dec) covers local vs Claude, but the full-stack build is not started",
-        "verdict": "The Local AI video (164 views after 2 days) confirms the appetite. Make the full build next as the parent for the cheap-model Shorts; it fits Week 4's '$10/Month Production AI Stack'."
+        "verdict": "The Local AI video (400 views after 9 days) confirms the appetite. Make the full build next as the parent for the cheap-model Shorts; it fits Week 4's '$10/Month Production AI Stack'."
       },
       {
         "title": "Why junior developer jobs are shifting toward AI Delivery Pilot roles in 2027",
         "rating": "Very likely",
         "status": "Made: _tYzckEn6O8 (published 21 Nov)",
-        "verdict": "Made after the analysis, and it is the best result of the comeback: 602 views after 16 days (7 Dec), though growth has flattened (+8 in a week). Packaging fixes are still unapplied: see the video review below."
+        "verdict": "Made after the analysis, and it is the best result of the comeback: 602 views after 23 days (14 Dec), flat for two weeks. Packaging fixes are still unapplied: see the video review below."
       },
       {
         "title": "Stop wasting context windows: a lean multi-agent coding workflow",
@@ -146,7 +141,7 @@
         "views": 602,
         "likes": 2,
         "comments": 1,
-        "ageDays": 16
+        "ageDays": 23
       },
       "verdict": "good",
       "verdictLabel": "Strong video, weak packaging",
@@ -193,7 +188,7 @@
         }
       ],
       "judgeOn": "2026-11-28: after 7 days, compare views/day with 'Become a Delivery Pilot' (about 11 views/day). If it's lower after the retitle, the topic is fine and the packaging needs another pass.",
-      "judgeOutcome": "2026-12-07: 602 views after 16 days. Growth has slowed (594 on 30 Nov, +8 in a week, about 1 a day). Earlier: 594 after 9 days (66 a day, about 6× the roughly 11 views/day benchmark of 'Become a Delivery Pilot'), with title and description unchanged, so the topic and data-led hook did the work. The packaging fixes below are still unapplied and are the cheapest next step to restart growth."
+      "judgeOutcome": "2026-12-14: 602 views after 23 days, no change since 7 Dec (about 0 a day). Earlier: 594 after 9 days (66 a day, about 6× the roughly 11 views/day benchmark of 'Become a Delivery Pilot'), with title and description unchanged, so the topic and data-led hook did the work. The packaging fixes below are still unapplied and are the cheapest next step to restart growth."
     }
   ]
 }

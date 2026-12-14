@@ -4,13 +4,46 @@
   "total": 15,
   "videos": [
     {
+      "id": "-s1xcN9CWQ4",
+      "title": "Normal Claude waits. Claude Duet messages you first \ud83d\udcf2 #shorts",
+      "type": "Short",
+      "url": "https://www.youtube.com/shorts/-s1xcN9CWQ4",
+      "published": "2026-12-13 16:42 UTC",
+      "date": "2026-12-13",
+      "views": 19,
+      "thumbnail": "https://i2.ytimg.com/vi/-s1xcN9CWQ4/hqdefault.jpg",
+      "description_snippet": "Normal Claude waits for a question. Claude Duet messages you first: a morning brief, email, calendar and Slack, its own cloud computer, and it asks before anything sensitive. Full ..."
+    },
+    {
+      "id": "BWLZbg5IXcU",
+      "title": "Claude Duet Explained in 3 Minutes \u2014 The Bar Just Moved Again",
+      "type": "Long Video",
+      "url": "https://www.youtube.com/watch?v=BWLZbg5IXcU",
+      "published": "2026-12-13 15:32 UTC",
+      "date": "2026-12-13",
+      "views": 25,
+      "thumbnail": "https://i3.ytimg.com/vi/BWLZbg5IXcU/hqdefault.jpg",
+      "description_snippet": "Anthropic released Claude Duet \u2014 an AI assistant that doesn't wait for your prompt. It messages you first, runs in its own cloud computer, connects to your email, calendar, Slack, ..."
+    },
+    {
+      "id": "gKR2rT5F-oM",
+      "title": "Jimmy Carr on AI: 4 Survival Rules for 2027 (JRE #2571)",
+      "type": "Long Video",
+      "url": "https://www.youtube.com/watch?v=gKR2rT5F-oM",
+      "published": "2026-12-07 17:00 UTC",
+      "date": "2026-12-07",
+      "views": 219,
+      "thumbnail": "https://i4.ytimg.com/vi/gKR2rT5F-oM/hqdefault.jpg",
+      "description_snippet": "Joe Rogan was talking over Jimmy Carr on JRE #2571\u2014so I isolated Jimmy's sharpest insights on AI, attention, addiction, and play, and distilled them into 4 survival rules for build..."
+    },
+    {
       "id": "MTEB_pzcwBI",
       "title": "How Close Is Local AI to Claude? (And My Hybrid Plan)",
       "type": "Long Video",
       "url": "https://www.youtube.com/watch?v=MTEB_pzcwBI",
       "published": "2026-12-05 19:00 UTC",
       "date": "2026-12-05",
-      "views": 164,
+      "views": 400,
       "thumbnail": "https://i2.ytimg.com/vi/MTEB_pzcwBI/hqdefault.jpg",
       "description_snippet": "A used graphics card now codes like Claude did 18 months ago, but a $22,299 Mac still scores below Claude's cheapest model. So how close is local AI, really? Not one number: three ..."
     },
@@ -21,7 +54,7 @@
       "url": "https://www.youtube.com/watch?v=RJZX44-IFBs",
       "published": "2026-12-03 19:00 UTC",
       "date": "2026-12-03",
-      "views": 25,
+      "views": 32,
       "thumbnail": "https://i3.ytimg.com/vi/RJZX44-IFBs/hqdefault.jpg",
       "description_snippet": "Tony Robbins warned that by 2027, artificial intelligence and fleet-learned robotics will fracture traditional career ladders\u2014and the biggest shock isn't just lost paychecks, it's ..."
     },
@@ -32,7 +65,7 @@
       "url": "https://www.youtube.com/watch?v=ClPn5a1IfP8",
       "published": "2026-12-01 19:00 UTC",
       "date": "2026-12-01",
-      "views": 10,
+      "views": 11,
       "thumbnail": "https://i4.ytimg.com/vi/ClPn5a1IfP8/hqdefault.jpg",
       "description_snippet": "In November 2024, Ben Affleck explained AI better than most experts: a library of vectors of meaning, plus transformers that interpret context. Thirteen months later, Disney licens..."
     },
@@ -43,7 +76,7 @@
       "url": "https://www.youtube.com/watch?v=mJn4_SS80xc",
       "published": "2026-11-28 22:30 UTC",
       "date": "2026-11-28",
-      "views": 120,
+      "views": 123,
       "thumbnail": "https://i2.ytimg.com/vi/mJn4_SS80xc/hqdefault.jpg",
       "description_snippet": "AI is rewriting who gets paid. In 1947, $65 of every $100 an American company earned went to the people doing the work. Today it's $53, the lowest ever recorded. Here are the 4 new..."
     },
@@ -98,7 +131,7 @@
       "url": "https://www.youtube.com/watch?v=u27o3jaoQnI",
       "published": "2026-11-17 23:32 UTC",
       "date": "2026-11-17",
-      "views": 164,
+      "views": 191,
       "thumbnail": "https://i2.ytimg.com/vi/u27o3jaoQnI/hqdefault.jpg",
       "description_snippet": "I built a live overlay app that acts as your personal real-time interview coach: it asks relevant interview questions, listens to your answers with speech-to-text, and uses a large..."
     },
@@ -120,7 +153,7 @@
       "url": "https://www.youtube.com/watch?v=fnKeTQYBHN8",
       "published": "2026-11-11 22:20 UTC",
       "date": "2026-11-11",
-      "views": 132,
+      "views": 139,
       "thumbnail": "https://i3.ytimg.com/vi/fnKeTQYBHN8/hqdefault.jpg",
       "description_snippet": "Claude just added new artifact types (Docs, Slides, Design, Data, and a Whiteboard / infinite canvas), but they did not show up on my account. In this video I go looking for the mi..."
     },
@@ -134,39 +167,6 @@
       "views": 188,
       "thumbnail": "https://i3.ytimg.com/vi/rbWBJqBU1EY/hqdefault.jpg",
       "description_snippet": "$200 a month for an AI sub? That's a car payment. \ud83d\ude97\n\nCheap models guess. Turn on the LSP (Language Server Protocol) in Kilo Code and the red squiggles go straight to the agent: wro..."
-    },
-    {
-      "id": "wJxEb3wR9Ps",
-      "title": "AI Has No Values. You Do. (You're the Pilot)",
-      "type": "Short",
-      "url": "https://www.youtube.com/shorts/wJxEb3wR9Ps",
-      "published": "2026-11-10 19:58 UTC",
-      "date": "2026-11-10",
-      "views": 23,
-      "thumbnail": "https://i4.ytimg.com/vi/wJxEb3wR9Ps/hqdefault.jpg",
-      "description_snippet": "A horse had no values. Neither does AI.\n\nSomeone says technology is never neutral. We rode horses and drove cars, and now we pilot bots, robots and AI. Arguing about whether the ma..."
-    },
-    {
-      "id": "s1nD2loqPso",
-      "title": "Make DeepSeek work like a frontier model in Kilo CLI",
-      "type": "Short",
-      "url": "https://www.youtube.com/shorts/s1nD2loqPso",
-      "published": "2026-11-10 13:35 UTC",
-      "date": "2026-11-10",
-      "views": 198,
-      "thumbnail": "https://i4.ytimg.com/vi/s1nD2loqPso/hqdefault.jpg",
-      "description_snippet": "How can you make DeepSeek work as good as a frontier CLI?\n\n\ud83d\udc49 Join the community (click): https://www.skool.com/delivery-pilot-8938\n\nThe formula:\nKilo CLI + LSP + Indexing + JEV + D..."
-    },
-    {
-      "id": "VOtlOfpXVU8",
-      "title": "Become a Delivery Pilot: Why AI Is Building AI (and What to Do About It)",
-      "type": "Long Video",
-      "url": "https://www.youtube.com/watch?v=VOtlOfpXVU8",
-      "published": "2026-11-09 18:31 UTC",
-      "date": "2026-11-09",
-      "views": 137,
-      "thumbnail": "https://i3.ytimg.com/vi/VOtlOfpXVU8/hqdefault.jpg",
-      "description_snippet": "AI is now building AI. So what is left for people to do? Rifat Erdem Sahin explains why we are moving from riders, to drivers, to pilots of AI bots, and what it takes to become a D..."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07",
-  "lastScan": "2026-12-07",
+  "updated": "2026-12-14",
+  "lastScan": "2026-12-14",
   "lastScanLooked": 60,
   "criteria": {
     "starRatio": 5,
@@ -28,6 +28,20 @@
     "cheap AI model coding"
   ],
   "videos": [
+    {
+      "id": "qdji8DDIDGE",
+      "title": "Modern Web Development with AI coding Workflow | GDG Devfest 2026",
+      "channel": "Kon-Tum-Web : คนทำเว็บคุณรู้มั้ย......",
+      "channelUrl": "https://www.youtube.com/@KonTumWeb",
+      "subs": 649,
+      "views": 22331,
+      "published": "2026-11-16",
+      "status": "To watch",
+      "idea": "",
+      "found": "2026-12-14",
+      "checked": "2026-12-14",
+      "via": "scan"
+    },
     {
       "id": "KnqTiAXUH7M",
       "title": "How to reverse engineer any editing style (Turned it into a skill)",
